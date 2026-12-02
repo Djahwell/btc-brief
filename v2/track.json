@@ -1,6 +1,6 @@
 {
  "schema": "brief-v2-track/1",
- "generatedAt": "2026-12-01T15:54:07.699Z",
+ "generatedAt": "2026-12-02T02:08:03.030Z",
  "label": "live (frozen daily snapshots)",
  "definitions": "STAGE4-PLAN §4",
  "rows": [
@@ -133,6 +133,11 @@
    "date": "2026-12-01",
    "status": "missing",
    "reason": "no cycle read that day's daily.json by the 02:07 UTC cycle"
+  },
+  {
+   "date": "2026-12-02",
+   "status": "missing",
+   "reason": "no frozen record (no VPS cycle reached the Worker)"
   }
  ],
  "entry": {
@@ -149,16 +154,16 @@
   "otherDeclarations": 0,
   "byHash": {},
   "withheldDays": 0,
-  "missingDays": 26
+  "missingDays": 27
  },
  "tendency": {
   "note": "tendency outcomes start after 180 days of records"
  },
  "eventFlag": {
   "definition": "FORWARD-EVENTS.md",
-  "days": 25,
+  "days": 26,
   "flagged": 4,
-  "unflagged": 21,
+  "unflagged": 22,
   "minEach": 40,
   "status": "collecting"
  },
