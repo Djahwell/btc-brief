@@ -1,6 +1,6 @@
 {
  "schema": "brief-v2-track/1",
- "generatedAt": "2026-12-02T02:08:03.030Z",
+ "generatedAt": "2026-12-02T21:35:57.928Z",
  "label": "live (frozen daily snapshots)",
  "definitions": "STAGE4-PLAN §4",
  "rows": [
@@ -137,7 +137,7 @@
   {
    "date": "2026-12-02",
    "status": "missing",
-   "reason": "no frozen record (no VPS cycle reached the Worker)"
+   "reason": "no cycle read that day's daily.json by the 02:07 UTC cycle"
   }
  ],
  "entry": {
