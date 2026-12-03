@@ -204,6 +204,15 @@
    "events": [],
    "recordedAt": "2026-12-02T02:07:58.433Z",
    "sourcesOk": true
+  },
+  {
+   "date": "2026-12-03",
+   "within48h": true,
+   "events": [
+    "NFP 2026-12-04T13:30:00.000Z"
+   ],
+   "recordedAt": "2026-12-03T07:01:49.148Z",
+   "sourcesOk": true
   }
  ]
 }
