@@ -1,6 +1,6 @@
 {
  "schema": "brief-v2-track/1",
- "generatedAt": "2026-12-04T00:58:37.278Z",
+ "generatedAt": "2026-12-04T14:43:37.352Z",
  "label": "live (frozen daily snapshots)",
  "definitions": "STAGE4-PLAN §4",
  "rows": [
@@ -146,13 +146,29 @@
   },
   {
    "date": "2026-12-04",
-   "status": "missing",
-   "reason": "no frozen record (no VPS cycle reached the Worker)"
+   "status": "scored",
+   "score": -2,
+   "band": "Neutral",
+   "bullPlus": false,
+   "declarationHash": "f241978d70ea0d7c6af12a96b8552d2cfa4a322798b5411fba014ff4f4207287",
+   "entry": 52752.73,
+   "closed": false,
+   "tendency": {
+    "score": 0,
+    "band": "Neutral"
+   }
   }
  ],
  "entry": {
-  "declarationHash": null,
-  "byBand": {},
+  "declarationHash": "f241978d70ea0d7c6af12a96b8552d2cfa4a322798b5411fba014ff4f4207287",
+  "byBand": {
+   "Neutral": {
+    "days": 1,
+    "done": 0,
+    "meanRet7d": null,
+    "meanMae7d": null
+   }
+  },
   "bullPlus": {
    "n": 0,
    "meanRet7d": null
@@ -162,9 +178,28 @@
    "meanRet7d": null
   },
   "otherDeclarations": 0,
-  "byHash": {},
+  "byHash": {
+   "f241978d70ea0d7c6af12a96b8552d2cfa4a322798b5411fba014ff4f4207287": {
+    "byBand": {
+     "Neutral": {
+      "days": 1,
+      "done": 0,
+      "meanRet7d": null,
+      "meanMae7d": null
+     }
+    },
+    "bullPlus": {
+     "n": 0,
+     "meanRet7d": null
+    },
+    "nonBullPlus": {
+     "n": 0,
+     "meanRet7d": null
+    }
+   }
+  },
   "withheldDays": 0,
-  "missingDays": 29
+  "missingDays": 28
  },
  "tendency": {
   "note": "tendency outcomes start after 180 days of records"
@@ -178,6 +213,28 @@
   "status": "collecting"
  },
  "fw1": {
-  "status": "not started"
+  "first": "2026-12-04",
+  "months": 0,
+  "days": 0,
+  "constants": {
+   "checkpoints": [
+    12,
+    18,
+    24
+   ],
+   "minEpisodes": 20,
+   "minShift": 30,
+   "alpha": 0.05,
+   "beyondTrendP": 0.2,
+   "maeMargin": -0.01,
+   "blockFloor": 10,
+   "reps": 10000,
+   "seed": 20261106,
+   "minBandEpisodes": 10,
+   "cost": 0.001,
+   "minLongShare": 0.1
+  },
+  "status": "collecting",
+  "nextCheck": "12 months"
  }
 }

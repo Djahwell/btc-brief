@@ -1,14 +1,14 @@
 {
  "schema": "brief-v2-daily/1",
  "codeVersion": "v2-daily/1.0.0",
- "generatedAt": "2026-12-04T00:57:56.378Z",
+ "generatedAt": "2026-12-04T14:42:52.604Z",
  "inputs": {
   "btc_daily_close": {
    "value": 52752.73,
    "unit": "USD",
    "window": "1d",
    "asOf": "2026-12-03",
-   "fetchedAt": "2026-12-04T00:57:57.804Z",
+   "fetchedAt": "2026-12-04T14:42:54.522Z",
    "source": "Coinbase BTC-USD daily candles",
    "scope": "Coinbase spot (USD)",
    "quality": "OK",
@@ -25,18 +25,18 @@
    "unit": "index 0-100",
    "window": "1d",
    "asOf": "2026-12-04",
-   "fetchedAt": "2026-12-04T00:57:57.864Z",
+   "fetchedAt": "2026-12-04T14:42:54.626Z",
    "source": "alternative.me Fear & Greed",
    "scope": "third-party composite (includes momentum and volatility)",
    "quality": "OK",
    "staleAfterSec": 172800
   },
   "mvrv": {
-   "value": 1.1157941007953422,
+   "value": 1.0106494025130808,
    "unit": "ratio",
    "window": "1d",
-   "asOf": "2026-12-02",
-   "fetchedAt": "2026-12-04T00:57:58.301Z",
+   "asOf": "2026-12-03",
+   "fetchedAt": "2026-12-04T14:42:55.252Z",
    "source": "CoinMetrics community CapMVRVCur",
    "scope": "network-wide; Coin Metrics data (CC BY-NC 4.0)",
    "quality": "OK",
@@ -51,40 +51,40 @@
    "attribution": "Data: Coin Metrics Community (CC BY-NC 4.0)"
   },
   "stablecoin_supply": {
-   "value": 241605446347.46002,
+   "value": 241276537814.18,
    "unit": "USD",
    "window": "1d",
-   "asOf": "2026-12-03",
-   "fetchedAt": "2026-12-04T00:57:58.356Z",
+   "asOf": "2026-12-04",
+   "fetchedAt": "2026-12-04T14:42:55.376Z",
    "source": "DefiLlama stablecoins (USDT + USDC circulating)",
    "scope": "USDT + USDC, all chains",
    "quality": "OK",
    "staleAfterSec": 172800
   },
   "lth_net_30d": {
-   "value": -9587,
+   "value": -11702,
    "unit": "BTC/day",
    "window": "30-day calendar change ÷ days",
-   "asOf": "2026-12-02",
-   "fetchedAt": "2026-12-04T00:58:10.797Z",
+   "asOf": "2026-12-03",
+   "fetchedAt": "2026-12-04T14:43:08.469Z",
    "source": "Bitcoin Magazine Pro LTH supply (full trace; dated by price alignment to Bitstamp)",
    "scope": "network-wide, single provider",
    "quality": "OK",
    "staleAfterSec": 259200,
-   "lth_supply_btc": 15975602,
+   "lth_supply_btc": 15889668,
    "align_err_pct": 0.021
   },
   "coinbase_premium_adj_repro": {
-   "value": -0.02312251390291231,
+   "value": -0.02025122731960649,
    "unit": "%",
    "window": "24h median (reproducibility copy; the VPS value is the live one)",
-   "asOf": "2026-12-04T00:00:00.000Z",
-   "fetchedAt": "2026-12-04T00:58:14.143Z",
+   "asOf": "2026-12-04T14:00:00.000Z",
+   "fetchedAt": "2026-12-04T14:43:12.098Z",
    "source": "Coinbase BTC-USD, Coinbase USDT-USD, Binance BTCUSDT (vision), hourly",
    "scope": "reproducibility check only",
    "quality": "OK",
    "staleAfterSec": 86400,
-   "z30": -2.5572339188792546,
+   "z30": -2.1037350212882107,
    "dayMedians": {
     "2026-11-04": -0.003142111756354593,
     "2026-11-05": -0.002274779571642682,
@@ -7269,15 +7269,15 @@
     {
      "d": "2026-12-02",
      "v": 1.1157941007953422
+    },
+    {
+     "d": "2026-12-03",
+     "v": 1.0106494025130808
     }
    ]
   },
   "stablecoin_supply": {
    "rows": [
-    {
-     "d": "2025-10-10",
-     "v": 253375359054
-    },
     {
      "d": "2025-10-11",
      "v": 254114160185
@@ -8952,16 +8952,16 @@
     },
     {
      "d": "2026-12-03",
-     "v": 241605446347.46002
+     "v": 241605446348
+    },
+    {
+     "d": "2026-12-04",
+     "v": 241276537814.18
     }
    ]
   },
   "lth_supply": {
    "rows": [
-    {
-     "d": "2025-11-30",
-     "v": 14096930
-    },
     {
      "d": "2025-12-01",
      "v": 14076879
@@ -10397,6 +10397,10 @@
     {
      "d": "2026-12-02",
      "v": 15975602
+    },
+    {
+     "d": "2026-12-03",
+     "v": 15889668
     }
    ]
   },
@@ -10559,6 +10563,10 @@
     {
      "d": "2026-12-03",
      "v": -0.0004922975
+    },
+    {
+     "d": "2026-12-04",
+     "v": -0.00039501875
     }
    ]
   }
