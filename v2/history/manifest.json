@@ -1,32 +1,32 @@
 {
  "schema": "brief-v2-history/1",
  "codeVersion": "v2-daily/1.0.0",
- "generatedAt": "2026-11-05T13:08:55.235Z",
+ "generatedAt": "2026-12-04T03:20:36.787Z",
  "files": {
   "coinbase_daily": {
    "source": "Coinbase BTC-USD daily",
    "unit": "USD; v BTC",
-   "rows": 4126,
+   "rows": 4155,
    "first": "2015-07-20T00:00:00.000Z",
-   "last": "2026-11-04T00:00:00.000Z",
+   "last": "2026-12-03T00:00:00.000Z",
    "gaps": [],
-   "sha256": "02cd9f62481d91fcb9072fff5fc04b037741516347c18063795f582c996165a4"
+   "sha256": "3a86a012a718bb4e14739c259f770bb68024a1eb76e0730962dec7312062dbec"
   },
   "bitstamp_daily": {
    "source": "Bitstamp BTC-USD daily",
    "unit": "USD; v BTC",
-   "rows": 4691,
+   "rows": 4720,
    "first": "2014-01-01T00:00:00.000Z",
-   "last": "2026-11-04T00:00:00.000Z",
+   "last": "2026-12-03T00:00:00.000Z",
    "gaps": [],
-   "sha256": "12eec185602b30ffc1707bb23711032871114245d5eb78c1d290e10940ef9fd4"
+   "sha256": "116bab23e58d5b3308b941ecfc6d3c826ae667cfd8f4d31dc8fb972264d19bdb"
   },
   "coinbase_premium_legs_1h": {
    "source": "Coinbase BTC-USD, Coinbase USDT-USD, Binance BTCUSDT (vision mirror) hourly closes",
    "unit": "USD / USDT; adj_pct %",
-   "rows": 48254,
-   "first": "2021-05-04T01:00:00.000Z",
-   "last": "2026-11-05T12:00:00.000Z",
+   "rows": 49028,
+   "first": "2021-05-01T00:00:00.000Z",
+   "last": "2026-12-04T02:00:00.000Z",
    "gaps": [
     {
      "after": "2021-08-13T01:00:00.000Z",
@@ -37,31 +37,19 @@
      "missing": 2
     },
     {
-     "after": "2023-03-04T17:00:00.000Z",
-     "missing": 4
-    },
-    {
      "after": "2023-03-24T12:00:00.000Z",
      "missing": 1
-    },
-    {
-     "after": "2025-10-25T14:00:00.000Z",
-     "missing": 6
-    },
-    {
-     "after": "2026-05-08T01:00:00.000Z",
-     "missing": 5
     }
    ],
-   "sha256": "6990af70101f1b3847853233977de538de4bdf3394ba9288cde21c67493ef821"
+   "sha256": "212acb277c521ed34c43ac0f87933d1e1bdb5fe104de9e4883c89286c187559a"
   },
   "binance_premium_index_1h": {
    "source": "data.binance.vision premiumIndexKlines BTCUSDT 1h",
    "unit": "fraction",
    "missingMonths": [],
-   "rows": 59663,
+   "rows": 60431,
    "first": "2020-01-01T00:00:00.000Z",
-   "last": "2026-10-31T23:00:00.000Z",
+   "last": "2026-11-30T23:00:00.000Z",
    "gaps": [
     {
      "after": "2020-12-01T22:00:00.000Z",
@@ -86,30 +74,26 @@
     {
      "after": "2026-06-28T23:00:00.000Z",
      "missing": 24
-    },
-    {
-     "after": "2026-10-27T23:00:00.000Z",
-     "missing": 48
     }
    ],
-   "sha256": "3c63d57e4bcb5714c3c317e47a2cfd1bc50a57a514e2b510db87f6330d43c8d0"
+   "sha256": "2e4e62d001e4400e14df17ec5e861d0096bdb015deed74877ac990970f953247"
   },
   "binance_funding": {
    "source": "data.binance.vision fundingRate BTCUSDT",
    "unit": "fraction per interval",
    "missingMonths": [],
-   "rows": 7488,
+   "rows": 7578,
    "first": "2020-01-01T00:00:00.000Z",
-   "last": "2026-10-31T16:00:00.000Z",
+   "last": "2026-11-30T16:00:00.000Z",
    "gaps": [],
-   "sha256": "6d0f4b9a73d8894262e78c1f491786a89ad813788216d7e172732923f6dc3686"
+   "sha256": "f04ca6179b304a6a82f2b883a47194210ec9ca2111c65eac1a840c59b59c13b0"
   },
   "fear_greed": {
    "source": "alternative.me",
    "unit": "index",
-   "rows": 3196,
+   "rows": 3225,
    "first": "2018-02-01T00:00:00.000Z",
-   "last": "2026-11-05T00:00:00.000Z",
+   "last": "2026-12-04T00:00:00.000Z",
    "gaps": [
     {
      "after": "2018-04-13T00:00:00.000Z",
@@ -120,44 +104,45 @@
      "missing": 1
     }
    ],
-   "sha256": "d6cadb301415e581eda17153f66729e67f4be6c0ca44bc9f77fafcaaaec0f31c"
+   "sha256": "ed411c8308fc4a4f20ee43050848af771f7faa8918024f683c7f3b924009f146"
   },
   "coinmetrics_mvrv": {
    "source": "CoinMetrics community CapMVRVCur",
    "unit": "ratio",
    "licence": "CC BY-NC 4.0",
-   "rows": 5954,
+   "rows": 5983,
    "first": "2010-07-18T00:00:00.000Z",
-   "last": "2026-11-04T00:00:00.000Z",
+   "last": "2026-12-03T00:00:00.000Z",
    "gaps": [],
-   "sha256": "cc89c193a1708715316e30503a656bca3ccd717c3f9d58d726a72a43cbaee892"
+   "sha256": "f396ec285109f25ee6404f16e8a57d9a2059094eb50cfe08a988badccaf206b2"
   },
   "bgeometrics_realized": {
    "source": "BGeometrics free tier",
    "unit": "USD",
    "rows": 1455,
-   "first": "2022-11-05T00:00:00.000Z",
-   "last": "2026-10-29T00:00:00.000Z",
+   "first": "2022-12-04T00:00:00.000Z",
+   "last": "2026-11-27T00:00:00.000Z",
    "gaps": [],
-   "sha256": "0b448e2a581d848fc41d2fd12d3bf5229a7c9500e760cc5373ffbda7b7d89454"
+   "sha256": "04ff97e5f7a21b08f8af99270d775d217f96c9de65a31884c23b83cd743bc570"
   },
   "stablecoins_usdt_usdc": {
    "source": "DefiLlama",
    "unit": "USD",
-   "rows": 3264,
+   "rows": 3293,
    "first": "2017-11-29T00:00:00.000Z",
-   "last": "2026-11-05T00:00:00.000Z",
+   "last": "2026-12-04T00:00:00.000Z",
    "gaps": [],
-   "sha256": "5fdc7a5d998c3be5bdb7bdf6153cc92807c466d384091be4c825ae70c45f1b13"
+   "sha256": "f470edb8ac4735713c0c41ce28708c608bdb674fc6a9f9444c2c6d28911c573e"
   },
   "bmp_lth": {
    "source": "Bitcoin Magazine Pro LTH supply (full chart trace; dated by price alignment to Bitstamp closes)",
    "unit": "BTC",
-   "medianAlignErrPct": 0.11,
+   "medianAlignErrPct": 0.109,
+   "ambiguousDatePct": 23.6,
    "revisionNote": "values as published at build time; earlier vintages may differ",
-   "rows": 4594,
-   "first": "2014-02-21T00:00:00.000Z",
-   "last": "2026-11-04T00:00:00.000Z",
+   "rows": 4623,
+   "first": "2014-02-20T00:00:00.000Z",
+   "last": "2026-12-02T00:00:00.000Z",
    "gaps": [
     {
      "after": "2014-04-26T00:00:00.000Z",
@@ -292,7 +277,7 @@
      "missing": 4
     }
    ],
-   "sha256": "e061cc660a11ff70dab03176a8db43da2c6a5e6e816247d2b3946fac8e064c4c"
+   "sha256": "fcfcde6d6ca640db4b42057d3609cc37d6804ac8c8db96f58e1c82117af2a8bf"
   }
  },
  "errors": []
