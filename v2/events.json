@@ -1,12 +1,12 @@
 {
  "schema": "brief-v2-events/1",
- "generatedAt": "2026-12-05T07:30:30.729Z",
+ "generatedAt": "2026-12-05T15:31:30.805Z",
  "sources": {
   "fomc": {
    "ok": true,
    "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
    "count": 57,
-   "fetchedAt": "2026-12-05T07:30:30.173Z"
+   "fetchedAt": "2026-12-05T15:31:29.798Z"
   },
   "cpi": {
    "ok": true,
@@ -29,7 +29,7 @@
   "options": {
    "ok": true,
    "rule": "last Friday 08:00 UTC (Deribit)",
-   "computedAt": "2026-12-05T07:30:30.729Z"
+   "computedAt": "2026-12-05T15:31:30.805Z"
   }
  },
  "events": [
