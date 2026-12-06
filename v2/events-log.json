@@ -229,6 +229,13 @@
    "events": [],
    "recordedAt": "2026-12-05T07:30:30.729Z",
    "sourcesOk": true
+  },
+  {
+   "date": "2026-12-06",
+   "within48h": false,
+   "events": [],
+   "recordedAt": "2026-12-06T07:18:14.790Z",
+   "sourcesOk": true
   }
  ]
 }
