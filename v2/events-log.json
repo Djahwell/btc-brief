@@ -243,6 +243,15 @@
    "events": [],
    "recordedAt": "2026-12-07T07:52:32.212Z",
    "sourcesOk": true
+  },
+  {
+   "date": "2026-12-08",
+   "within48h": true,
+   "events": [
+    "FOMC 2026-12-09T19:00:00.000Z"
+   ],
+   "recordedAt": "2026-12-08T10:49:15.326Z",
+   "sourcesOk": true
   }
  ]
 }
