@@ -1,6 +1,6 @@
 {
  "schema": "brief-v2-track/1",
- "generatedAt": "2026-12-08T10:49:20.082Z",
+ "generatedAt": "2026-12-08T18:10:03.255Z",
  "label": "live (frozen daily snapshots)",
  "definitions": "STAGE4-PLAN §4",
  "rows": [
@@ -234,7 +234,7 @@
  },
  "fw1": {
   "first": "2026-12-04",
-  "months": 0.1,
+  "months": 0.2,
   "days": 0,
   "constants": {
    "checkpoints": [
