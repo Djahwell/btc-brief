@@ -1,12 +1,12 @@
 {
  "schema": "brief-v2-events/1",
- "generatedAt": "2026-12-09T20:43:53.290Z",
+ "generatedAt": "2026-12-10T14:18:46.357Z",
  "sources": {
   "fomc": {
    "ok": true,
    "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
    "count": 57,
-   "fetchedAt": "2026-12-09T20:43:52.317Z"
+   "fetchedAt": "2026-12-10T14:18:45.807Z"
   },
   "cpi": {
    "ok": true,
@@ -29,7 +29,7 @@
   "options": {
    "ok": true,
    "rule": "last Friday 08:00 UTC (Deribit)",
-   "computedAt": "2026-12-09T20:43:53.290Z"
+   "computedAt": "2026-12-10T14:18:46.357Z"
   }
  },
  "events": [
@@ -96,7 +96,7 @@
   {
    "t": "2027-03-17T18:00:00.000Z",
    "kind": "FOMC",
-   "label": "FOMC decision",
+   "label": "FOMC decision + projections",
    "impact": "high"
   },
   {
@@ -138,7 +138,7 @@
   {
    "t": "2027-06-09T18:00:00.000Z",
    "kind": "FOMC",
-   "label": "FOMC decision",
+   "label": "FOMC decision + projections",
    "impact": "high"
   },
   {
@@ -192,7 +192,7 @@
   {
    "t": "2027-09-15T18:00:00.000Z",
    "kind": "FOMC",
-   "label": "FOMC decision",
+   "label": "FOMC decision + projections",
    "impact": "high"
   },
   {
@@ -228,7 +228,7 @@
   {
    "t": "2027-11-17T19:00:00.000Z",
    "kind": "FOMC",
-   "label": "FOMC decision",
+   "label": "FOMC decision + projections",
    "impact": "high"
   },
   {
