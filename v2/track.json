@@ -1,6 +1,6 @@
 {
  "schema": "brief-v2-track/1",
- "generatedAt": "2026-12-10T22:30:11.900Z",
+ "generatedAt": "2026-12-11T14:54:34.117Z",
  "label": "live (frozen daily snapshots)",
  "definitions": "STAGE4-PLAN §4",
  "rows": [
@@ -152,7 +152,9 @@
    "bullPlus": false,
    "declarationHash": "f241978d70ea0d7c6af12a96b8552d2cfa4a322798b5411fba014ff4f4207287",
    "entry": 52752.73,
-   "closed": false,
+   "ret7d": -0.11124921876081117,
+   "mae7d": -0.22637823672822244,
+   "closed": true,
    "tendency": {
     "score": 0,
     "band": "Neutral"
@@ -187,6 +189,11 @@
    "date": "2026-12-10",
    "status": "missing",
    "reason": "no cycle read that day's daily.json by the 02:07 UTC cycle"
+  },
+  {
+   "date": "2026-12-11",
+   "status": "missing",
+   "reason": "no cycle read that day's daily.json by the 02:07 UTC cycle"
   }
  ],
  "entry": {
@@ -194,9 +201,9 @@
   "byBand": {
    "Neutral": {
     "days": 1,
-    "done": 0,
-    "meanRet7d": null,
-    "meanMae7d": null
+    "done": 1,
+    "meanRet7d": -0.11124921876081117,
+    "meanMae7d": -0.22637823672822244
    }
   },
   "bullPlus": {
@@ -204,8 +211,8 @@
    "meanRet7d": null
   },
   "nonBullPlus": {
-   "n": 0,
-   "meanRet7d": null
+   "n": 1,
+   "meanRet7d": -0.11124921876081117
   },
   "otherDeclarations": 0,
   "byHash": {
@@ -213,9 +220,9 @@
     "byBand": {
      "Neutral": {
       "days": 1,
-      "done": 0,
-      "meanRet7d": null,
-      "meanMae7d": null
+      "done": 1,
+      "meanRet7d": -0.11124921876081117,
+      "meanMae7d": -0.22637823672822244
      }
     },
     "bullPlus": {
@@ -223,29 +230,29 @@
      "meanRet7d": null
     },
     "nonBullPlus": {
-     "n": 0,
-     "meanRet7d": null
+     "n": 1,
+     "meanRet7d": -0.11124921876081117
     }
    }
   },
   "withheldDays": 0,
-  "missingDays": 34
+  "missingDays": 35
  },
  "tendency": {
   "note": "tendency outcomes start after 180 days of records"
  },
  "eventFlag": {
   "definition": "FORWARD-EVENTS.md",
-  "days": 34,
-  "flagged": 7,
+  "days": 35,
+  "flagged": 8,
   "unflagged": 27,
   "minEach": 40,
   "status": "collecting"
  },
  "fw1": {
   "first": "2026-12-04",
-  "months": 0.2,
-  "days": 0,
+  "months": 0.3,
+  "days": 1,
   "constants": {
    "checkpoints": [
     12,
