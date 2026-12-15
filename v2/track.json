@@ -1,6 +1,6 @@
 {
  "schema": "brief-v2-track/1",
- "generatedAt": "2026-12-15T01:26:12.136Z",
+ "generatedAt": "2026-12-15T19:27:30.333Z",
  "label": "live (frozen daily snapshots)",
  "definitions": "STAGE4-PLAN §4",
  "rows": [
@@ -212,15 +212,24 @@
   },
   {
    "date": "2026-12-15",
-   "status": "missing",
-   "reason": "no frozen record (no VPS cycle reached the Worker)"
+   "status": "scored",
+   "score": 1,
+   "band": "Neutral",
+   "bullPlus": false,
+   "declarationHash": "f241978d70ea0d7c6af12a96b8552d2cfa4a322798b5411fba014ff4f4207287",
+   "entry": 45702.56,
+   "closed": false,
+   "tendency": {
+    "score": -2,
+    "band": "Neutral"
+   }
   }
  ],
  "entry": {
   "declarationHash": "f241978d70ea0d7c6af12a96b8552d2cfa4a322798b5411fba014ff4f4207287",
   "byBand": {
    "Neutral": {
-    "days": 1,
+    "days": 2,
     "done": 1,
     "meanRet7d": -0.11124921876081117,
     "meanMae7d": -0.22680854621173163
@@ -239,7 +248,7 @@
    "f241978d70ea0d7c6af12a96b8552d2cfa4a322798b5411fba014ff4f4207287": {
     "byBand": {
      "Neutral": {
-      "days": 1,
+      "days": 2,
       "done": 1,
       "meanRet7d": -0.11124921876081117,
       "meanMae7d": -0.22680854621173163
@@ -256,7 +265,7 @@
    }
   },
   "withheldDays": 0,
-  "missingDays": 39
+  "missingDays": 38
  },
  "tendency": {
   "note": "tendency outcomes start after 180 days of records"
