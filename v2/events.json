@@ -1,12 +1,12 @@
 {
  "schema": "brief-v2-events/1",
- "generatedAt": "2026-12-16T17:05:58.514Z",
+ "generatedAt": "2026-12-17T05:40:05.850Z",
  "sources": {
   "fomc": {
    "ok": true,
    "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
    "count": 57,
-   "fetchedAt": "2026-12-16T17:05:57.426Z"
+   "fetchedAt": "2026-12-17T05:40:04.867Z"
   },
   "cpi": {
    "ok": true,
@@ -29,16 +29,10 @@
   "options": {
    "ok": true,
    "rule": "last Friday 08:00 UTC (Deribit)",
-   "computedAt": "2026-12-16T17:05:58.513Z"
+   "computedAt": "2026-12-17T05:40:05.850Z"
   }
  },
  "events": [
-  {
-   "t": "2026-12-09T19:00:00.000Z",
-   "kind": "FOMC",
-   "label": "FOMC decision + projections",
-   "impact": "high"
-  },
   {
    "t": "2026-12-10T13:30:00.000Z",
    "kind": "CPI",
