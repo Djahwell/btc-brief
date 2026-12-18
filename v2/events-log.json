@@ -320,6 +320,13 @@
    "events": [],
    "recordedAt": "2026-12-17T05:40:05.850Z",
    "sourcesOk": true
+  },
+  {
+   "date": "2026-12-18",
+   "within48h": false,
+   "events": [],
+   "recordedAt": "2026-12-18T05:05:28.505Z",
+   "sourcesOk": true
   }
  ]
 }
