@@ -1,6 +1,6 @@
 {
  "schema": "brief-v2-track/1",
- "generatedAt": "2026-12-21T14:59:59.435Z",
+ "generatedAt": "2026-12-22T06:34:46.564Z",
  "label": "live (frozen daily snapshots)",
  "definitions": "STAGE4-PLAN §4",
  "rows": [
@@ -218,7 +218,9 @@
    "bullPlus": false,
    "declarationHash": "f241978d70ea0d7c6af12a96b8552d2cfa4a322798b5411fba014ff4f4207287",
    "entry": 45702.56,
-   "closed": false,
+   "ret7d": -0.015460184287269696,
+   "mae7d": -0.07116800459317807,
+   "closed": true,
    "tendency": {
     "score": -2,
     "band": "Neutral"
@@ -253,6 +255,11 @@
    "date": "2026-12-21",
    "status": "missing",
    "reason": "no cycle read that day's daily.json by the 02:07 UTC cycle"
+  },
+  {
+   "date": "2026-12-22",
+   "status": "missing",
+   "reason": "no cycle read that day's daily.json by the 02:07 UTC cycle"
   }
  ],
  "entry": {
@@ -260,9 +267,9 @@
   "byBand": {
    "Neutral": {
     "days": 2,
-    "done": 1,
-    "meanRet7d": -0.11124921876081117,
-    "meanMae7d": -0.22680854621173163
+    "done": 2,
+    "meanRet7d": -0.06335470152404044,
+    "meanMae7d": -0.14898827540245485
    }
   },
   "bullPlus": {
@@ -270,8 +277,8 @@
    "meanRet7d": null
   },
   "nonBullPlus": {
-   "n": 1,
-   "meanRet7d": -0.11124921876081117
+   "n": 2,
+   "meanRet7d": -0.06335470152404044
   },
   "otherDeclarations": 0,
   "byHash": {
@@ -279,9 +286,9 @@
     "byBand": {
      "Neutral": {
       "days": 2,
-      "done": 1,
-      "meanRet7d": -0.11124921876081117,
-      "meanMae7d": -0.22680854621173163
+      "done": 2,
+      "meanRet7d": -0.06335470152404044,
+      "meanMae7d": -0.14898827540245485
      }
     },
     "bullPlus": {
@@ -289,29 +296,29 @@
      "meanRet7d": null
     },
     "nonBullPlus": {
-     "n": 1,
-     "meanRet7d": -0.11124921876081117
+     "n": 2,
+     "meanRet7d": -0.06335470152404044
     }
    }
   },
   "withheldDays": 0,
-  "missingDays": 44
+  "missingDays": 45
  },
  "tendency": {
   "note": "tendency outcomes start after 180 days of records"
  },
  "eventFlag": {
   "definition": "FORWARD-EVENTS.md",
-  "days": 45,
+  "days": 46,
   "flagged": 9,
-  "unflagged": 36,
+  "unflagged": 37,
   "minEach": 40,
   "status": "collecting"
  },
  "fw1": {
   "first": "2026-12-04",
   "months": 0.6,
-  "days": 11,
+  "days": 12,
   "constants": {
    "checkpoints": [
     12,
