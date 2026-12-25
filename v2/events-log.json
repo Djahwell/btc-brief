@@ -371,6 +371,15 @@
    ],
    "recordedAt": "2026-12-24T05:55:11.486Z",
    "sourcesOk": true
+  },
+  {
+   "date": "2026-12-25",
+   "within48h": true,
+   "events": [
+    "OPTIONS 2026-12-25T08:00:00.000Z"
+   ],
+   "recordedAt": "2026-12-25T05:46:56.139Z",
+   "sourcesOk": true
   }
  ]
 }
