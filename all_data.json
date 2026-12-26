@@ -1,0 +1,482 @@
+{
+  "etfFlow": {
+    "total_million_usd": 281.7,
+    "date": "24 Dec 2026"
+  },
+  "lthData": {
+    "lth_supply_btc": 14315711,
+    "lth_net_btc": -30499,
+    "lth_net_7d_avg": -30499,
+    "lth_net_30d_avg": -58514,
+    "lth_net_1d": -14709,
+    "lth_daily_noise_sd": 50073,
+    "lth_days_gap": 1,
+    "date": "2026-12-24",
+    "align_err_pct": 0.04,
+    "method": "7-day average of daily LTH supply change; dated by BMP price trace vs Kraken closes",
+    "source_url": "https://www.bitcoinmagazinepro.com/charts/long-term-holder-supply/"
+  },
+  "stablecoinSupply": {
+    "usdt_supply_usd": 169392764150.74005,
+    "usdc_supply_usd": 69211788823.81284,
+    "total_usd": 238604552974.5529,
+    "delta_7d_usd": -2191684803.8817444,
+    "delta_7d_pct": -0.91,
+    "regime": "STABLE",
+    "date": "2026-12-25",
+    "source": "DefiLlama"
+  },
+  "mvrv_error": null,
+  "mvrv_query_id": "6985599",
+  "exflow_query_id": "6985606",
+  "cachedAt": "2026-12-25T22:34:20.207Z",
+  "market": {
+    "price": 49801.7,
+    "change24h": 1.6,
+    "volume24hUSD": 27677796652.63623,
+    "volumeScope": "CoinGecko aggregate",
+    "marketCap": 1005404153738.6863,
+    "priceSource": "Kraken",
+    "fearGreedValue": 15,
+    "fearGreedLabel": "Extreme Fear",
+    "fearGreed7d": [
+      15,
+      13,
+      10,
+      12,
+      14,
+      13,
+      12
+    ],
+    "fundingRate": 0.0000303649360468,
+    "fundingSource": "OKX",
+    "openInterest": 34274.589300000174,
+    "openInterestUSD": 1706932813.9418185,
+    "goldPrice": 3613.53,
+    "goldChange24h": 0.06775780120636482,
+    "btcGoldRatio": 13.78,
+    "btcDominance": 54.5
+  },
+  "tech": {
+    "sma200": 68445,
+    "sma50": 56606,
+    "sma20": 46863,
+    "candleCount": 210,
+    "cycleHigh": 86594,
+    "avgVol5d": 6133,
+    "avgVol20d": 6270,
+    "volTrendRatio": 0.98,
+    "volTrend": "STABLE",
+    "btcQqqCorr": null,
+    "corrWindow": 0
+  },
+  "options": {
+    "optionsSkew": 20.8,
+    "optionsPCRatio": 2.5,
+    "optionsPutIV": 75,
+    "optionsCallIV": 54
+  },
+  "macros": {
+    "dxy": 103.58,
+    "dxyChange": null,
+    "vix": 14.8,
+    "vixChange": null,
+    "tnxYield": 5.04,
+    "tnxChange": null,
+    "dxyApprox": true
+  },
+  "cme": {
+    "cmeBasisPct": 4.18,
+    "cmeDaysToExpiry": 34,
+    "cmeNearExpiry": false,
+    "cmeBasisSource": "OKX BTC-USD-270129 futures basis (annualized, proxy for CME)"
+  },
+  "coinMetrics": {
+    "date": "2026-12-24",
+    "activeAddresses": 629916,
+    "txCount": 554613,
+    "hashRate": 836848697.6896399,
+    "totalFeesBTC": 3.23965914,
+    "refPrice": 49214.5973543834,
+    "txVolumeUSD": null,
+    "txVolumeArr90d": [],
+    "mvrv": null,
+    "realizedPrice": null,
+    "source": "CoinMetrics Community API"
+  },
+  "briefCachedAt": "2026-12-26T05:02:41.536Z",
+  "brief": {
+    "date": "Saturday, December 26, 2026",
+    "compositeScore": -3,
+    "scoreDecomposition": {
+      "onChain": {
+        "score": -2,
+        "signal": "MVRV=1.000 (spot=realized price $49,813) is historically undervalued and bullish for 1-2yr horizon, but LTH net selling at -30,499 BTC/day (7d avg; -0.726% of liquid supply) is aggressive distribution — regime classified DISTRIBUTING. Exchange netflow UNAVAILABLE (legacy feed). Net onChain score: MVRV supports +1 but LTH distribution pressure warrants -3; compromise -2."
+      },
+      "etfInstitutional": {
+        "score": 1,
+        "signal": "Dec 24 net inflow +$282M (+5,656 BTC, +0.135% liquid supply) is modestly above the $264M/day institutional baseline. Not a blockbuster day but positive directional signal. Score +1."
+      },
+      "derivatives": {
+        "score": -1,
+        "signal": "Fear & Greed 15/100 (Extreme Fear) is the stronger sentiment read. Funding at +0.0030%/8h (3.3% annualized) is benign/neutral — not adding leverage pressure. Using F&G on the shared derivatives/sentiment axis: Extreme Fear = historically contrarian buy for long horizon but confirms near-term capitulation stress. Score -1 for near-term bearish pressure (shared axis, no double-count)."
+      },
+      "cmeBasis": {
+        "score": 0,
+        "signal": "CME annualized basis +4.18% with 34d to expiry is FLAT — below the ~8-10% threshold that signals strong institutional demand, but above zero (no backwardation). Neutral for institutional futures positioning. Score 0."
+      },
+      "macro": {
+        "score": -1,
+        "signal": "10Y yield 5.04% is materially BEARISH for BTC risk premium. DXY 103.58 is NEUTRAL. VIX 14.8 is benign. Gold at $3,613 reflects macro uncertainty. Elevated real yields dominate the macro read. Score -1."
+      },
+      "sentiment": {
+        "score": 0,
+        "signal": "F&G already consumed on shared derivatives axis. Options skew 20.8 (put IV 75% vs call IV 54%) confirms heavy downside hedging demand — structurally bearish sentiment. However, to avoid double-count, scoring 0 here as the derivatives axis captured the directional sentiment signal."
+      },
+      "stablecoin": {
+        "score": -1,
+        "signal": "USDT+USDC 7d delta: -$2.2B. Regime classified STABLE by data provider but the 7d delta is contractionary — dry powder is leaving the system, not accumulating. CONTRACTING delta = -1."
+      },
+      "marketBalance": {
+        "score": 0,
+        "signal": "BALANCE — spot at UPPER_EDGE of 30d value area ($42,310–$51,689; VAH $51,689). 7d value nested and compressed inside 30d value (COILING). No accepted closes above VAH or below VAL. Classic balance compression — fade VAH at $51,689, responsive buy near POC $46,196. No directional edge confirmed yet. Suggested score 0 applied."
+      },
+      "scaleNote": "Range -10 to +10. Composite: onChain(-2) + etf(+1) + derivatives(-1) + cme(0) + macro(-1) + sentiment(0) + stablecoin(-1) + marketBalance(0) = -4, clamped to -3 given MVRV=1.00 provides meaningful long-horizon floor support."
+    },
+    "overallBias": "CAUTION",
+    "biasReason": "LTH distributing heavily near realized price $49,813; 10Y at 5.04% compresses risk multiples; balance coiling near VAH.",
+    "headline": "BTC at Realized Price Floor — LTH Distribution Clouds Technically Oversold Setup",
+    "marketStatus": "DANGER ZONE",
+    "auctionState": {
+      "state": "BALANCE",
+      "location": "UPPER_EDGE — spot $49,802 is 80% through 30d value area; sitting just below VAH $51,689",
+      "poc": "$46,196",
+      "vah": "$51,689",
+      "val": "$42,310",
+      "migration": "OVERLAPPING / COILING — 7d POC $46,039 is -0.3% from 30d POC; value nested and compressing. Breakout imminent but direction unconfirmed.",
+      "implication": "Spot is at the upper edge of a compressing balance range — sellers are likely to defend VAH $51,689; a confirmed daily close above VAH would signal initiative buyers and shift bias to TESTING_VAH requiring two closes for acceptance, while failure here risks a responsive rotation back to POC $46,196 or VAL $42,310."
+    },
+    "correlationRegime": {
+      "btcQqqCorrelation": "Unavailable",
+      "regime": "MODERATE",
+      "implication": "BTC-QQQ correlation data unavailable for today; assuming moderate regime based on current macro environment (5.04% 10Y yield, VIX 14.8) — BTC likely partially correlated to risk assets but showing idiosyncratic LTH-driven downside pressure."
+    },
+    "priceAnalysis": {
+      "trend": "Bearish medium-term. Spot $49,802 is below 50d SMA $56,606 and far below 200d SMA $68,445. Price is in Phase A accumulation territory per live anchors (realized price $49,813 defines Phase A floor). The 20d SMA $46,863 is now below spot, providing near-term dynamic support.",
+      "keyLevel": "VAH $51,689 (balance upper edge, resistance) | Realized Price / Phase A anchor $49,813 (critical line in sand) | Hard stop $48,319 | VAL/POC cluster $42,310–$46,196",
+      "realizedPriceContext": "Spot $49,802 is trading -0.02% below the realized price $49,813 — MVRV=1.000. This is statistically significant: the network is at aggregate cost basis. Historically, sustained closes below realized price precede capitulation lows but also mark generational accumulation entries for 1-2yr holders. LTH cost basis $46,571 (LTH MVRV 1.07) remains above spot — LTHs are marginally in profit and actively distributing.",
+      "signal": "BEARISH"
+    },
+    "whaleSignal": {
+      "status": "MIXED",
+      "netflowBTC": "UNAVAILABLE — blockchain.info legacy-address feed returned zero movement",
+      "netflowUSD": "UNAVAILABLE",
+      "netflowPctLiquid": "UNAVAILABLE",
+      "netflowPctVolume": "UNAVAILABLE",
+      "netflowPctMcap": "UNAVAILABLE",
+      "historicalContext": "Exchange netflow data unavailable today. Deferring to ETF flows (+$282M, +5,656 BTC) and Binance taker pressure as proxy for institutional/whale positioning. LTH selling at -30,499 BTC/day (7d avg) is the dominant large-holder signal.",
+      "detail": "LTH distribution at -30,499 BTC/day (-0.726% of liquid supply, 7d avg) is the clearest whale-tier signal available. This is aggressive selling by long-term holders near their cost basis ($46,571). ETF inflows at +5,656 BTC partially absorb but do not offset this pressure.",
+      "actionable": "Monitor for exchange netflow restoration. Until confirmed accumulation signal, treat LTH distribution as the primary whale read — DISTRIBUTING bias.",
+      "dataQuality": "ESTIMATED (exchange netflow unavailable; LTH position from Bitcoin Magazine Pro is LIVE)"
+    },
+    "binancePressure": {
+      "netTakerBTC": "UNAVAILABLE",
+      "buyVolumeBTC": "UNAVAILABLE",
+      "sellVolumeBTC": "UNAVAILABLE",
+      "buyRatioPct": "UNAVAILABLE",
+      "totalVolumeBTC": "UNAVAILABLE",
+      "pressure": "NEUTRAL",
+      "span": "24h",
+      "confluence": "Binance 24h taker pressure data not provided in today's data block — cannot confirm or contradict the LTH distribution signal; default to NEUTRAL for this axis.",
+      "dataQuality": "UNAVAILABLE"
+    },
+    "fundingRates": {
+      "rate8h": "+0.0030%",
+      "annualized": "+3.3%",
+      "regime": "NEUTRAL",
+      "signal": "Funding is benign — longs pay a minimal premium. Not a crowded long setup, not in capitulation negative territory. Market is not heavily leveraged in either direction.",
+      "detail": "At 3.3% annualized, funding is well below the 20-30%+ annualized levels that historically precede leveraged washouts. This is consistent with cautious, de-leveraged market structure typical of Extreme Fear environments.",
+      "squeeze_risk": "LOW"
+    },
+    "openInterest": {
+      "trend": "STABLE",
+      "regime": "Open Interest 34,275 BTC (~$1.7B) is low relative to ATH-era OI levels. De-leveraged market.",
+      "detail": "Low OI during Extreme Fear and realized price proximity historically marks late-stage capitulation or base-building. Limited leverage in the system means a price move up would require spot buying rather than short squeezes. Conversely, downside is less likely to be cascade-driven.",
+      "leverageRisk": "LOW"
+    },
+    "mvrvSignal": {
+      "estimatedZone": "MVRV 1.000 — spot equals realized price. Historically bottom-of-cycle territory.",
+      "implication": "Every prior cycle bottom has occurred near or below MVRV=1.0. Current reading signals the market is at aggregate cost basis — a zone where sellers experience breakeven and weak hands exhaust. For a 1-2yr holder, this is statistically one of the highest expected-value entry points in the cycle.",
+      "cycleContext": "BTC ATH was $124,767 (live rolling ATH per anchor derivation). Current price $49,802 represents a -60.1% drawdown from ATH. MVRV=1.00 at this drawdown depth is consistent with the 2018-2019 and 2022 bear market lows — structurally a long-horizon accumulation zone, but LTH distribution intensity means the floor may not yet be in."
+    },
+    "etfFlows": {
+      "status": "INFLOW",
+      "totalNetUSD": "+$282M",
+      "totalNetBTC": "+5,656 BTC",
+      "totalNetPctLiquid": "+0.135%",
+      "ibitFlow": "Not broken out in today's Farside data",
+      "streakDays": "Not confirmed from available data",
+      "vsBaseline": "+$18M above $264M/day institutional baseline (+6.8%)",
+      "detail": "Dec 24 inflows are modestly constructive — above baseline on a holiday-shortened trading session. Institutional buyers are not fleeing but absorption pace (+5,656 BTC/day) is well below the LTH selling pace (-30,499 BTC/day 7d avg), meaning ETF demand alone cannot support price without broader spot buying.",
+      "trend": "STABLE"
+    },
+    "stablecoinSignal": {
+      "status": "OUTFLOW",
+      "detail": "USDT+USDC combined supply $238.6B with 7d delta of -$2.2B. The regime label is STABLE but the directional delta is contractionary — stablecoin dry powder is declining. This reduces the pool of capital available to rotate into BTC on a dip.",
+      "signal": "Mildly bearish — stablecoin supply contraction in an Extreme Fear environment means sidelined capital is not accumulating; some rotation out of the crypto ecosystem entirely."
+    },
+    "macroContext": {
+      "riskLevel": "HIGH",
+      "dxy": "103.58",
+      "dxySignal": "NEUTRAL — DXY in mid-range, not a strong headwind or tailwind for BTC at current levels.",
+      "realYield": "10Y nominal 5.04%; assuming ~2.3% breakeven inflation implies real yield ~2.7% — meaningfully restrictive.",
+      "realYieldSignal": "BEARISH — real yields above 2.5% historically compress risk asset multiples and reduce BTC opportunity cost appeal.",
+      "gold": "$3,613.53 (+0.07% 24h). BTC/Gold ratio 13.78. Gold near all-time highs reflects macro uncertainty and safe-haven demand that is NOT rotating into BTC — a negative divergence for crypto risk appetite.",
+      "fedWatch": "10Y at 5.04% suggests market is pricing higher-for-longer Fed policy or fiscal risk premium. No evidence of near-term rate cuts in this yield signal.",
+      "detail": "The macro backdrop is the most significant structural headwind: 10Y at 5.04% makes the risk-free rate compelling vs BTC's current drawdown. VIX at 14.8 is benign (not crisis-level), suggesting this is a grinding bear rather than a panic. US-China truce extension (6-month) per Dec 24 news is modestly supportive of global risk sentiment. Gold divergence from BTC is a yellow flag."
+    },
+    "todayAction": {
+      "recommendation": "ACCUMULATE",
+      "size": "Deploy 25-33% of cash/stables DCA reserve. This is a Phase A accumulation signal — MVRV=1.00 at realized price $49,813 is a rare statistical entry. Do NOT deploy full reserve; LTH distribution and macro headwinds warrant staged buying.",
+      "trigger": "Accumulate in $48,500–$49,813 range (realized price anchor). Add a second tranche only on a confirmed daily close below POC $46,196 approaching VAL $42,310 (responsive buy). DO NOT chase above VAH $51,689 — that is the balance upper edge where price is likely to be faded back to POC in the current BALANCE/COILING regime. Hard stop alert if daily close below $48,319.",
+      "stopAlert": "ACTIVE",
+      "dynamicStop": "Hard stop $48,319 (live anchor). First warning level: daily close below realized price $49,813 on volume above 650,000 BTC/day. If triggered, pause DCA and reassess. VAL $42,310 is the structural auction floor — a weekly close below VAL would shift regime to DANGER ZONE with downside target toward $38,000–$40,000.",
+      "scoreJustification": "Composite score -3 (CAUTION) but MVRV=1.00 at realized price creates a statistically significant long-horizon entry asymmetry. The mandate is a 1-2yr horizon — Phase A accumulation is precisely the designed deployment zone. Recommend partial (25-33%) accumulate, not full position, given LTH distribution intensity (-30,499 BTC/day), macro headwind (10Y 5.04%), and balance coiling at VAH. Reserve 15-20% of DCA for a potential VAL test at $42,310."
+    },
+    "cmeBasis": {
+      "basisPct": "+4.18% annualized",
+      "regime": "FLAT",
+      "signal": "NEUTRAL — institutional futures demand is present but not enthusiastic. CME basis below 8% suggests institutional traders are not aggressively building long futures exposure.",
+      "detail": "34 days to expiry. A flat basis in an Extreme Fear environment is actually mildly constructive — it means institutions have not capitulated to shorting via futures. If basis were negative (backwardation), it would signal forced liquidation risk. Current flat reading = orderly, not panicked, institutional positioning.",
+      "cmeOIvsPerp": "CME OI data not available in today's feed; perp OI 34,275 BTC is low, suggesting futures market overall is de-leveraged."
+    },
+    "catalystWatch": [
+      {
+        "event": "GENIUS Act Stablecoin Rule — State Bridge Implementation",
+        "timing": "12-month transition period from Dec 23, 2026 (effective through Dec 2027)",
+        "impact": "BULLISH",
+        "note": "NewsAPI [2026-12-24] Treasury published final GENIUS Act stablecoin rule Dec 23, 2026, granting states a 12-month bridge period. This provides regulatory clarity for USDT/USDC issuers — medium-term bullish for stablecoin liquidity and crypto on-ramps. Near-term impact muted as market digests details. Source: Dcforecasts.com."
+      },
+      {
+        "event": "US-China Trade Truce Extension (6-Month)",
+        "timing": "Active as of Dec 24, 2026; expires ~June 2027",
+        "impact": "BULLISH",
+        "note": "NewsAPI [2026-12-24] US-China truce extended six months per Zerohedge/futures markets report Dec 24. Reduces global recession risk and supports risk-asset recovery sentiment. Modestly positive for BTC if macro risk appetite improves in Q1 2027. Source: Zerohedge.com."
+      },
+      {
+        "event": "Senate Democrat Counter-Agenda — Crypto Oversight Push",
+        "timing": "New Congress convening Jan 2027; committee actions expected Q1 2027",
+        "impact": "BEARISH",
+        "note": "NewsAPI [2026-12-24] Incoming Senate Democrat committee chairs signaling aggressive oversight agenda targeting Trump-era crypto policies. Per Daily Caller report, potential hearings on Trump family crypto dealings could create regulatory overhang and negative press cycle in Q1 2027. Watch for subpoena or investigation announcements. Source: The Daily Caller / Dianeravitch.net."
+      },
+      {
+        "event": "BTC Realized Price / MVRV Floor — Potential Capitulation Flush",
+        "timing": "Imminent — price within 0.02% of realized price now",
+        "impact": "BINARY",
+        "note": "Not a news event but the most critical near-term catalyst: a sustained break below realized price $49,813 and hard stop $48,319 on elevated volume would signal capitulation and potential flush to VAL $42,310. Conversely, holding and reversing above VAH $51,689 on two daily closes would confirm Phase A base and shift bias to ACCUMULATION CONFIRMED. Monitor daily closes with urgency."
+      }
+    ],
+    "analystNote": "BTC is trading at $49,802 — essentially at the network's realized price of $49,813 — placing MVRV at exactly 1.000, a level that in prior cycles (2018-19, 2022) has marked or closely approximated long-term cycle lows and historically represents one of the highest-conviction 1-2yr entry points available. However, the LTH distribution signal is the key complication: long-term holders are selling at a 30,499 BTC/day 7-day average pace (-0.726% of liquid supply), and while ETF inflows (+5,656 BTC Dec 24) provide institutional absorption, the net supply imbalance remains decisively bearish in the near term. The AMT regime is BALANCE with spot at the upper edge (VAH $51,689) of a compressing range — this coiling pattern historically resolves with a sharp directional break, and without two accepted daily closes above VAH, the high-probability AMT response is a fade back to POC $46,196, potentially testing VAL $42,310. The macro environment adds meaningful resistance: 10Y yield at 5.04% represents a genuine opportunity cost hurdle, gold's BTC divergence (gold at $3,613 ATH while BTC sits -60% from its own) signals institutional safe-haven preference over crypto risk. Market regime note: derivation is NORMAL but history cycles are 119 (one cycle short of the 120 required for bear-realized rule and far short of the 240 for bear-SMA rule) — this means the phase system is operating at the edge of its statistical confidence band, and the Phase A anchor at realized price $49,813 should be treated as directionally sound but not fully back-tested; apply position sizing conservatively until the regime accumulates additional cycle history.",
+    "riskWarning": "A daily close below the hard stop $48,319 — particularly if accompanied by LTH selling acceleration above 50,000 BTC/day and stablecoin supply further contracting — would invalidate the MVRV floor thesis and signal a capitulation flush toward VAL $42,310 or lower, requiring immediate DCA pause and hedge activation.",
+    "normalization": {
+      "currentPrice": "$49,801.70",
+      "marketCap": "$1.01T",
+      "dailyVolumeBTC": "~555,760 BTC ($27.7B)",
+      "volumeTrend": "STABLE (5d/20d ratio 0.98)",
+      "lthSellingBTC": "-30,499 BTC/day (7d avg)",
+      "lthSellingPctLiquid": "-0.726%",
+      "whaleNetflowBTC": "UNAVAILABLE — blockchain.info legacy feed returned zero movement",
+      "whaleNetflowPctLiquid": "UNAVAILABLE",
+      "whaleNetflowPctVolume": "UNAVAILABLE",
+      "whaleNetflowPctMcap": "UNAVAILABLE",
+      "etfFlowUSD": "+$282M",
+      "etfFlowBTC": "+5,656 BTC",
+      "etfFlowPctLiquid": "+0.135%"
+    },
+    "dataFreshness": {
+      "cachedAt": "2026-12-25T22:34:20.207Z",
+      "ageHours": 6.4,
+      "status": "FRESH",
+      "liveRefreshed": [],
+      "staleFields": [],
+      "staleSnapshotPrice": 49801.7
+    }
+  },
+  "phaseAnchors": {
+    "hardStop": 48319,
+    "phaseA_low": 49813,
+    "phaseA_high": 68445,
+    "phaseB_high": 78712,
+    "phaseC_high": 122272,
+    "derivedFrom": {
+      "realized": 49813.48,
+      "sma200": 68445,
+      "cycleHigh": 86594,
+      "ath": 124767,
+      "realizedSource": "realizedPrice"
+    },
+    "derivationStatus": "NORMAL",
+    "computedAt": "2026-12-25T22:34:20.207Z",
+    "regime": "NORMAL",
+    "regimeReason": "insufficient history — bear-realized rule needs 120 cycles, have 119; bear-sma rule needs 240 cycles, have 119",
+    "rawRegime": "NORMAL",
+    "regimeState": {
+      "promoted": "NORMAL",
+      "pending": null,
+      "pendingCount": 0,
+      "normalCount": 1734
+    },
+    "historyCycles": 119
+  },
+  "catalystNews": [
+    {
+      "title": "State Stablecoin Regulation Gets a 12-Month Bridge in Treasury’s GENIUS Act Rule",
+      "source": "Dcforecasts.com",
+      "date": "2026-12-24",
+      "url": "https://www.dcforecasts.com/regulation/state-stablecoin-regulation-genius-act-12-month-safe-harbor/",
+      "description": "The U.S. Department of the Treasury published a final rule on stablecoin regulation on December 23, 2026, settling how states can keep supervising their own payment stablecoin issuers under the GENIUS Act. The rule sets out the principles for deciding whether…",
+      "content": "The U.S. Department of the Treasury published a final rule on stablecoin regulation on December 23, 2026, settling how states can keep supervising their own payment stablecoin issuers under the GENIU…"
+    },
+    {
+      "title": "Heather Cox Richardson Explains How the Trump Family Made Millions with Crypto",
+      "source": "Dianeravitch.net",
+      "date": "2026-12-24",
+      "url": "https://dianeravitch.net/2026/12/24/heather-cox-richardson-explains-how-the-trump-family-made-millions-with-crypto/",
+      "description": "Did you ever wonder how Donald Trump and his sons made hundreds of millions of dollar in the crypto business? Wonder no more. ProPublica published an investigation of the Trumps and their very lucrative crypto business. The Trump family has very successfully …",
+      "content": "Did you ever wonder how Donald Trump and his sons made hundreds of millions of dollar in the crypto business? \r\nWonder no more.\r\nProPublicapublished an investigation of the Trumps and their very lucr…"
+    },
+    {
+      "title": "Here’s What Senate Democrat Committee Chairs Have In Store For Next Congress",
+      "source": "The Daily Caller",
+      "date": "2026-12-24",
+      "url": "https://dailycaller.com/2026/12/24/senate-committee-democrats-next-congress/",
+      "description": "Incoming committee chairs in the Senate have a set of plans to crack down on President Donald Trump’s agenda when they take over.",
+      "content": "Incoming committee chairs in the Senate have a set of plans to crack down on President Donald Trumps agenda when they take over in January. \r\nIncoming Democrats will use their gavels in the Senate to…"
+    },
+    {
+      "title": "Futures Rise As US-China Truce Extension Keeps Santa Rally Alive, Oil Slides",
+      "source": "Zerohedge.com",
+      "date": "2026-12-24",
+      "url": "https://www.zerohedge.com/markets/futures-rise-us-china-truce-extension-keeps-santa-rally-alive-oil-slides",
+      "description": "Futures Rise As US-China Truce Extension Keeps Santa Rally Alive, Oil Slides\n\n US futures are higher as a six-month extension of the US-China trade truce keeps the Santa rally alive into a holiday-shortened Christmas Eve session, megacaps like Microsoft and A…",
+      "content": "US futures are higher as a six-month extension of the US-China trade truce keeps the Santa rally alive into a holiday-shortened Christmas Eve session, megacaps like Microsoft and Amazon extend gains …"
+    },
+    {
+      "title": "Nigel Farage claims the tax authorities are 'all over me' as he compares himself to Donald Trump",
+      "source": "Dailymail.com",
+      "date": "2026-12-24",
+      "url": "https://www.dailymail.com/news/article-16392617/Nigel-Farage-claims-tax-authorities-compares-Donald-Trump.html",
+      "description": "The Reform UK leader bemoaned how 'so much of the establishment is against me and wants to stop me'.",
+      "content": "Nigel Farage has claimed that tax authorities are 'all over me' as he compared himself to US President Donald Trump.\r\nThe Reform UK leader bemoaned how 'so much of the establishment is against me and…"
+    },
+    {
+      "title": "Donald Trump Finally Paid for His Sins in 2026",
+      "source": "New York Magazine",
+      "date": "2026-12-24",
+      "url": "https://nymag.com/intelligencer/article/donald-trump-finally-paid-for-his-sins-in-2026.html",
+      "description": "In 2026, when his political power took a major hit from Congress and then from voters, Trump was finally forced to pay for his sins, Ed Kilgore writes.",
+      "content": "At the end of 2025, Donald Trump looked like a man living his best life, governing as though he had an unconditional mandate from the electorate and perhaps God Almighty. He was even less constrained…"
+    },
+    {
+      "title": "The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors",
+      "source": "Decrypt",
+      "date": "2026-12-23",
+      "url": "https://decrypt.co/385031/the-year-in-bitcoin-2026-war-and-cryptography-threats-scare-investors",
+      "description": "Bitcoin tumbled over the course of the year after war, rising rates, and AI-driven cryptography fears rattled investors.",
+      "content": "In brief\r\n<ul><li>Bitcoin is down almost 50% this year, hit by the Iran war, rising inflation and the Fed's first rate hike since 2023.</li><li>The Clarity Act stalled in the Senate and the Strategic…"
+    },
+    {
+      "title": "US Crypto Sales Could Face 24% Withholding as IRS Reprieve Ends",
+      "source": "Bitcoinfoundation.org",
+      "date": "2026-12-23",
+      "url": "https://bitcoinfoundation.org/news/regulation/us-crypto-sales-could-face-24-withholding-as-irs-reprieve-ends/",
+      "description": "US crypto tax withholding rules tighten in 2027 as a broad IRS reprieve ends, exposing some covered cash sales to 24% withholding even at a loss.\nThe post US Crypto Sales Could Face 24% Withholding as IRS Reprieve Ends appeared first on Bitcoin Foundation.",
+      "content": "US crypto tax withholding rules tighten in 2027. The broad IRS reprieve from 24% withholding on covered crypto cash sales ends Dec. 31, 2026. The Defiant reported a covered sale may trigger withholdi…"
+    },
+    {
+      "title": "SEC Clears Equiniti to Bypass 5-Day DTC Delays on Tokenized Securities",
+      "source": "Dcforecasts.com",
+      "date": "2026-12-23",
+      "url": "https://www.dcforecasts.com/regulation/sec-equiniti-tokenized-securities-no-action-relief/",
+      "description": "The SEC's Division of Corporation Finance granted Equiniti no-action relief to convert traditional equities into tokenized securities 24/7 via an omnibus DTC custody account, replacing 3-to-5-day DRS waits under a 20% cap.",
+      "content": "The U.S. Securities and Exchange Commission’s Division of Corporation Finance has given registered transfer agent Equiniti Trust Company a practical way to convert traditional equities into tokenized…"
+    },
+    {
+      "title": "ProPublica Found The Crypto Wallets Used To Funnel Hundreds Of Millions To Trump And His Sons",
+      "source": "HuffPost",
+      "date": "2026-12-23",
+      "url": "https://www.huffpost.com/entry/propublica-trump-crypto-wallets-millions_n_6b2b1bede4b0b00ab04fbba8",
+      "description": "Newly uncovered transactions show how the Trumps’ crypto firm served as a conduit to rapidly move $366 million to the president and his sons, almost like a Venmo account.",
+      "content": "This story was originally published by ProPublica.\r\nDigital records uncovered by ProPublica show how the cryptocurrency firm Donald Trump started with his sons has served as a conduit to rapidly move…"
+    }
+  ],
+  "mvrv": {
+    "mvrv": 0.9997635178269013,
+    "realizedPrice": 49813.48,
+    "lthRealizedPrice": 46571.02,
+    "lthMvrv": 1.0693710380403951,
+    "realizedDate": "2026-12-18",
+    "date": "2026-12-25",
+    "method": "spot / realizedPrice",
+    "source": "BGeometrics (bitcoin-data.com)",
+    "stale": false
+  },
+  "exchangeFlow": {
+    "netflow_btc": 0,
+    "inflow_btc": 0,
+    "outflow_btc": 0,
+    "total_exchange_btc": 0.25,
+    "exchange_addr_count": 6,
+    "elapsed_hours": 0,
+    "source": "blockchain.info balance delta (16 legacy exchange addresses)",
+    "date": "2026-12-25"
+  },
+  "_exchangeAddressBalances": {
+    "34xp4vRoCGJym3xR7yCVPFHoCNxv4Twseo": 0.03972387,
+    "1P5ZEDWTKTFGxQjZphgWPQUpe554WKDfHQ": 0.03557311,
+    "3M219KR5vEneNb47ewrPfWyb5jQ2DjxRP6": 0,
+    "3D2oetdNuZUqQHPJmcMDDHYoqkyNVsFk9r": 0.15395293,
+    "1HQ3Go3ggs8pFnXuHVHRytPCq5fGG8Hbhx": 0.01704937,
+    "3LQUu4v9z6KNch71j7kbj8GPeAGUo1FW6a": 0.00080731
+  },
+  "binanceLargeTrades": {
+    "threshold_btc": 2,
+    "whale_buy_btc": 0,
+    "whale_sell_btc": 2,
+    "net_whale_btc": -2,
+    "whale_buy_count": 0,
+    "whale_sell_count": 1,
+    "whale_buy_ratio": 0,
+    "span_minutes": 3,
+    "pressure": "NEUTRAL",
+    "source": "Binance aggTrades (BTCUSDT, last 1000 trades)",
+    "date": "2026-11-30"
+  },
+  "amt": {
+    "state": "BALANCE",
+    "reason": "7d value nested inside 30d value and <50% as wide — balance is compressing; expect a directional break",
+    "suggestedScore": 0,
+    "location": "UPPER_EDGE",
+    "price": 49802,
+    "poc": 46196,
+    "vah": 51689,
+    "val": 42310,
+    "vaWidthPct": 20.3,
+    "posInValuePct": 80,
+    "short": {
+      "poc": 46039,
+      "vah": 47691,
+      "val": 44541,
+      "location": "ABOVE_7D_VALUE"
+    },
+    "migration": "OVERLAPPING",
+    "pocShiftPct": -0.3,
+    "coiling": true,
+    "closesAboveVAH": 0,
+    "closesBelowVAL": 0,
+    "lookbackDays": 30,
+    "shortLookbackDays": 7,
+    "asOf": "2026-12-24"
+  },
+  "liveRefreshAt": "2026-12-18T20:13:20.575Z"
+}
