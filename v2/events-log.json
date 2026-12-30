@@ -408,6 +408,13 @@
    "events": [],
    "recordedAt": "2026-12-29T06:57:35.508Z",
    "sourcesOk": true
+  },
+  {
+   "date": "2026-12-30",
+   "within48h": false,
+   "events": [],
+   "recordedAt": "2026-12-30T06:01:29.728Z",
+   "sourcesOk": true
   }
  ]
 }
