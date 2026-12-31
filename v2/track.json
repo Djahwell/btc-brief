@@ -1,6 +1,6 @@
 {
  "schema": "brief-v2-track/1",
- "generatedAt": "2026-12-30T14:08:41.186Z",
+ "generatedAt": "2026-12-31T06:02:28.449Z",
  "label": "live (frozen daily snapshots)",
  "definitions": "STAGE4-PLAN §4",
  "rows": [
@@ -300,6 +300,11 @@
    "date": "2026-12-30",
    "status": "missing",
    "reason": "no cycle read that day's daily.json by the 02:07 UTC cycle"
+  },
+  {
+   "date": "2026-12-31",
+   "status": "missing",
+   "reason": "no cycle read that day's daily.json by the 02:07 UTC cycle"
   }
  ],
  "entry": {
@@ -342,23 +347,23 @@
    }
   },
   "withheldDays": 0,
-  "missingDays": 53
+  "missingDays": 54
  },
  "tendency": {
   "note": "tendency outcomes start after 180 days of records"
  },
  "eventFlag": {
   "definition": "FORWARD-EVENTS.md",
-  "days": 54,
+  "days": 55,
   "flagged": 11,
-  "unflagged": 43,
+  "unflagged": 44,
   "minEach": 40,
   "status": "collecting"
  },
  "fw1": {
   "first": "2026-12-04",
   "months": 0.9,
-  "days": 20,
+  "days": 21,
   "constants": {
    "checkpoints": [
     12,
