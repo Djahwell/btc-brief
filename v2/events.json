@@ -1,12 +1,12 @@
 {
  "schema": "brief-v2-events/1",
- "generatedAt": "2026-12-31T14:22:25.976Z",
+ "generatedAt": "2027-01-01T06:36:18.807Z",
  "sources": {
   "fomc": {
    "ok": true,
    "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
    "count": 57,
-   "fetchedAt": "2026-12-31T14:22:25.217Z"
+   "fetchedAt": "2027-01-01T06:36:17.893Z"
   },
   "cpi": {
    "ok": true,
@@ -29,16 +29,10 @@
   "options": {
    "ok": true,
    "rule": "last Friday 08:00 UTC (Deribit)",
-   "computedAt": "2026-12-31T14:22:25.975Z"
+   "computedAt": "2027-01-01T06:36:18.807Z"
   }
  },
  "events": [
-  {
-   "t": "2026-12-25T08:00:00.000Z",
-   "kind": "OPTIONS",
-   "label": "Quarterly BTC options expiry (Deribit)",
-   "impact": "high"
-  },
   {
    "t": "2027-01-13T13:30:00.000Z",
    "kind": "CPI",
@@ -233,6 +227,12 @@
   },
   {
    "t": "2028-01-28T08:00:00.000Z",
+   "kind": "OPTIONS",
+   "label": "Monthly BTC options expiry (Deribit)",
+   "impact": "medium"
+  },
+  {
+   "t": "2028-02-25T08:00:00.000Z",
    "kind": "OPTIONS",
    "label": "Monthly BTC options expiry (Deribit)",
    "impact": "medium"
