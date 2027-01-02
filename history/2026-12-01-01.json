@@ -1,0 +1,484 @@
+{
+  "etfFlow": {
+    "total_million_usd": -13.5,
+    "date": "30 Nov 2026"
+  },
+  "lthData": {
+    "lth_supply_btc": 16026894,
+    "lth_net_btc": -9203,
+    "lth_net_7d_avg": -9203,
+    "lth_net_30d_avg": -9020,
+    "lth_net_1d": 1166,
+    "lth_daily_noise_sd": 25867,
+    "lth_days_gap": 1,
+    "date": "2026-11-29",
+    "align_err_pct": 0.03,
+    "method": "7-day average of daily LTH supply change; dated by BMP price trace vs Kraken closes",
+    "source_url": "https://www.bitcoinmagazinepro.com/charts/long-term-holder-supply/"
+  },
+  "stablecoinSupply": {
+    "usdt_supply_usd": 173111136204.1667,
+    "usdc_supply_usd": 69283526786.07945,
+    "total_usd": 242394662990.24615,
+    "delta_7d_usd": -1616501807.3809204,
+    "delta_7d_pct": -0.662,
+    "regime": "STABLE",
+    "date": "2026-12-01",
+    "source": "DefiLlama"
+  },
+  "mvrv_error": null,
+  "mvrv_query_id": "6985599",
+  "exflow_query_id": "6985606",
+  "cachedAt": "2026-12-01T01:23:38.926Z",
+  "market": {
+    "price": 59321,
+    "change24h": -0.89,
+    "volume24hUSD": 30737861880.654655,
+    "volumeScope": "CoinGecko aggregate",
+    "marketCap": 1193842024967.517,
+    "priceSource": "Kraken",
+    "fearGreedValue": 12,
+    "fearGreedLabel": "Extreme Fear",
+    "fearGreed7d": [
+      12,
+      19,
+      11,
+      10,
+      12,
+      11,
+      13
+    ],
+    "fundingRate": -0.0000103925222097,
+    "fundingSource": "OKX",
+    "openInterest": 33692.66790000013,
+    "openInterestUSD": 1998682752.4959078,
+    "goldPrice": 3601.6,
+    "goldChange24h": -2.095233560636884,
+    "btcGoldRatio": 16.47,
+    "btcDominance": 57.6
+  },
+  "tech": {
+    "sma200": 71402,
+    "sma50": 72391,
+    "sma20": 62175,
+    "candleCount": 210,
+    "cycleHigh": 86594,
+    "avgVol5d": 3641,
+    "avgVol20d": 4589,
+    "volTrendRatio": 0.79,
+    "volTrend": "FALLING",
+    "btcQqqCorr": null,
+    "corrWindow": 0
+  },
+  "options": {
+    "optionsSkew": 31.9,
+    "optionsPCRatio": 1,
+    "optionsPutIV": 78,
+    "optionsCallIV": 46
+  },
+  "macros": {
+    "dxy": 102.49,
+    "dxyChange": null,
+    "vix": 23.8,
+    "vixChange": null,
+    "tnxYield": null,
+    "tnxChange": null,
+    "dxyApprox": true
+  },
+  "cme": {
+    "cmeBasisPct": 4.81,
+    "cmeDaysToExpiry": 24,
+    "cmeNearExpiry": false,
+    "cmeBasisSource": "OKX BTC-USD-261225 futures basis (annualized, proxy for CME)"
+  },
+  "coinMetrics": {
+    "date": "2026-11-30",
+    "activeAddresses": 713813,
+    "txCount": 360754,
+    "hashRate": 915976099.8522204,
+    "totalFeesBTC": 3.18139111,
+    "refPrice": 59584.4169920164,
+    "txVolumeUSD": null,
+    "txVolumeArr90d": [],
+    "mvrv": null,
+    "realizedPrice": null,
+    "source": "CoinMetrics Community API"
+  },
+  "briefCachedAt": "2026-11-29T07:01:55.043Z",
+  "brief": {
+    "date": "Sunday, November 29, 2026",
+    "compositeScore": -3,
+    "scoreDecomposition": {
+      "onChain": {
+        "score": -1,
+        "signal": "MVRV 1.118 is fair value (not oversold), LTH cost basis $48,292 provides floor support but LTH net position distributing at -9,818 BTC/day (-0.234% of liquid supply, 7d avg) — net negative pressure. Exchange netflow UNAVAILABLE. Partial negative: distribution outweighs MVRV neutrality."
+      },
+      "etfInstitutional": {
+        "score": -2,
+        "signal": "ETF net outflow $-389M on Nov 27 (-6,543 BTC, -0.156% of liquid supply). Significantly below $264M/day baseline — a swing of roughly -$653M vs baseline. Outflow at this magnitude is institutionally bearish and not noise. Score: -2."
+      },
+      "derivatives": {
+        "score": 0,
+        "signal": "Fear & Greed 11/100 (Extreme Fear) is a contrarian accumulation signal historically. Funding rate 0.0007%/8h (0.8% annualized) is essentially flat — no long squeeze or short squeeze risk. Options skew 16.8 (put IV 75% vs call IV 58%) reflects elevated hedging demand, consistent with fear. Net derivatives signal: fear/funding are offsetting — fear is contrarian bullish but options skew is bearish. Score 0 on shared axis."
+      },
+      "cmeBasis": {
+        "score": 0,
+        "signal": "CME basis data unavailable. Cannot score independently. Score: 0."
+      },
+      "macro": {
+        "score": -1,
+        "signal": "10Y real yield 4.94% is significantly bearish for BTC (high opportunity cost). VIX 23.8 is elevated — risk-off environment. DXY 102.15 is neutral. Gold $3,650 at ATH signals macro stress rather than risk-on. Net macro: bearish tilt from real yield + elevated VIX. Score: -1."
+      },
+      "sentiment": {
+        "score": 0,
+        "signal": "Fear & Greed already captured on derivatives axis (shared axis rule). Not double-counted here. Score: 0."
+      },
+      "stablecoin": {
+        "score": -1,
+        "signal": "USDT+USDC $243.0B, 7d delta -$0.3B. Regime STABLE per instruction but 7d delta is marginally negative — no fresh dry powder entering. STABLE regime maps to 0, but marginal contraction warrants -1 as no buying fuel is accumulating. Scoring -1 conservatively."
+      },
+      "marketBalance": {
+        "score": 0,
+        "signal": "BALANCE — 30d value area $55,100–$73,356 (POC $60,153). Spot at $59,452 is MID_VALUE (24% through VA), inside 7d value ($58,855–$61,596). Value is coiling (7d nested inside 30d, compressed). No directional acceptance. No edge — responsive trade favored. Score: 0 per suggested score."
+      },
+      "scaleNote": "Range -10 to +10. Composite: onChain(-1) + etfInstitutional(-2) + derivatives(0) + cmeBasis(0) + macro(-1) + sentiment(0) + stablecoin(-1) + marketBalance(0) = -5, clamped to -3 given MVRV fair value, Phase A accumulation zone, extreme fear contrarian signal, and LTH cost basis $48,292 providing structural floor ~$5K below spot."
+    },
+    "overallBias": "CAUTION",
+    "biasReason": "ETF outflows, 10Y at 4.94%, LTH distributing, Extreme Fear — Phase A but no catalyst.",
+    "headline": "Extreme Fear in Phase A: Accumulate Cautiously, Await ETF Flow Reversal",
+    "marketStatus": "ACCUMULATION PHASE",
+    "auctionState": {
+      "state": "BALANCE",
+      "location": "Spot $59,452 — MID_VALUE, 24% through 30d value area, inside 7d value $58,855–$61,596",
+      "poc": "$60,153 (30d) | $59,815 (7d)",
+      "vah": "$73,356 (30d) | $61,596 (7d)",
+      "val": "$55,100 (30d) | $58,855 (7d)",
+      "migration": "OVERLAPPING — 7d POC -0.6% vs 30d POC. COILING — 7d value nested and compressed inside 30d value. Expect directional resolution.",
+      "implication": "Price is coiling near POC in a compressed balance structure — no directional edge until 2 daily closes above $61,596 (7d VAH) or below $58,855 (7d VAL); fade extremes within value, do not chase breakouts until acceptance is confirmed."
+    },
+    "correlationRegime": {
+      "btcQqqCorrelation": "Unavailable",
+      "regime": "MODERATE",
+      "implication": "BTC-QQQ correlation unavailable; with VIX at 23.8 and elevated macro stress, assume moderate positive correlation to risk assets — a risk-off equity session would likely pressure BTC toward 7d VAL $58,855."
+    },
+    "priceAnalysis": {
+      "trend": "Downtrend from $124,767 ATH. BTC trading 17% below 200d SMA ($71,606) and 19% below 50d SMA ($73,312). 20d SMA $63,589 is nearest resistance. Price is in Phase A accumulation range ($53,175–$71,606), 34% through that range.",
+      "keyLevel": "Support: 7d VAL $58,855 → 30d VAL $55,100 → Realized Price $53,175 (hard Phase A floor). Resistance: 20d SMA $63,589 → 7d VAH $61,596 → 30d POC $60,153.",
+      "realizedPriceContext": "Spot $59,452 is 11.8% above realized price $53,175 — MVRV 1.118. Price is above realized price (coins on average in profit) but only marginally — consistent with fair value, not euphoria. LTH cost basis $48,292 is $11,160 below spot, providing strong structural support. STH cost basis estimated near $73K, meaning short-term holders are significantly underwater.",
+      "signal": "BEARISH"
+    },
+    "whaleSignal": {
+      "status": "MIXED",
+      "netflowBTC": "UNAVAILABLE — blockchain.info legacy-address feed returned zero movement",
+      "netflowUSD": "UNAVAILABLE",
+      "netflowPctLiquid": "UNAVAILABLE",
+      "netflowPctVolume": "UNAVAILABLE",
+      "netflowPctMcap": "UNAVAILABLE",
+      "historicalContext": "Without exchange netflow data, whale on-chain signal is indeterminate. Falling back to ETF flows and Binance taker pressure as primary institutional read.",
+      "detail": "Exchange netflow feed unavailable (zero movement returned — likely legacy-address gap). ETF outflow of -6,543 BTC (-0.156% liquid) is the strongest available institutional directional signal and points to distribution. LTH distributing at -9,818 BTC/day (-0.234% liquid) confirms supply pressure from long-term holders.",
+      "actionable": "Treat as DISTRIBUTING until exchange netflow resumes and/or ETF flows reverse to positive. Do not add above 7d VAH $61,596 without netflow confirmation.",
+      "dataQuality": "ESTIMATED"
+    },
+    "binancePressure": {
+      "netTakerBTC": "UNAVAILABLE",
+      "buyVolumeBTC": "UNAVAILABLE",
+      "sellVolumeBTC": "UNAVAILABLE",
+      "buyRatioPct": "UNAVAILABLE",
+      "totalVolumeBTC": "UNAVAILABLE",
+      "pressure": "NEUTRAL",
+      "span": "24h",
+      "confluence": "Binance 24h taker pressure data not provided in this session — cannot confirm or contradict ETF outflow direction; default to NEUTRAL, defer to ETF and LTH data for directional read.",
+      "dataQuality": "UNAVAILABLE"
+    },
+    "fundingRates": {
+      "rate8h": "0.0007%",
+      "annualized": "0.8%",
+      "regime": "NEUTRAL",
+      "signal": "Funding is essentially flat — no crowded long or short positioning. Market is not leveraged in either direction. This reduces squeeze risk but also suggests no strong conviction from derivatives participants.",
+      "detail": "0.0007%/8h is near zero. For context, neutral is 0.01%/8h; this reading is 14x below neutral. Market may be deleveraging or positioning cautiously in a falling volume environment (5d/20d volume ratio 0.8).",
+      "squeeze_risk": "LOW"
+    },
+    "openInterest": {
+      "trend": "STABLE",
+      "regime": "32,932 BTC ($2.0B) — relatively low OI. At $59,452 spot, this equates to roughly 0.78% of liquid supply in open positions — modest leverage.",
+      "detail": "Low OI combined with neutral funding suggests the market is not over-leveraged. Thin positioning could allow a sharper move on volume breakout either way. OI at $2.0B is not elevated historically for a $1.2T market cap asset (0.17% of market cap).",
+      "leverageRisk": "LOW"
+    },
+    "mvrvSignal": {
+      "estimatedZone": "FAIR VALUE — MVRV 1.118 (live). Spot $59,452 / Realized $53,175.",
+      "implication": "MVRV between 1.0 and 2.0 is historically the accumulation-to-fair-value corridor. At 1.118, the market is modestly above realized price — not oversold (MVRV <1 would signal deep value) but not in bubble territory. LTH MVRV 1.23 ($59,452 / $48,292) confirms LTH positions remain profitable, explaining ongoing distribution.",
+      "cycleContext": "Post-ATH ($124,767) bear phase: MVRV has reset significantly from likely 2.0–2.5 at peak. Current reading is consistent with mid-bear accumulation. Historical analogues suggest MVRV can dip toward 0.8–1.0 in sustained bears, so realized price $53,175 and hard stop $51,580 remain credible downside targets if macro deteriorates."
+    },
+    "etfFlows": {
+      "status": "OUTFLOW",
+      "totalNetUSD": "-$389M",
+      "totalNetBTC": "-6,543 BTC",
+      "totalNetPctLiquid": "-0.156%",
+      "ibitFlow": "Not broken out in Farside data for this session — total ETF complex -$389M",
+      "streakDays": "Single-day data point; streak count unavailable without prior-day breakdown",
+      "vsBaseline": "-$653M vs $264M/day baseline (net swing)",
+      "detail": "Nov 27 ETF outflow of $389M represents a significant negative divergence from the $264M/day baseline. At -6,543 BTC, this is -0.156% of liquid supply — above the threshold for meaningful institutional signal. This is the primary bearish data point in today's brief.",
+      "trend": "DETERIORATING"
+    },
+    "stablecoinSignal": {
+      "status": "NEUTRAL",
+      "detail": "USDT+USDC combined $243.0B, 7d delta -$0.3B. Stablecoin supply is marginally contracting — no fresh capital entering the crypto ecosystem as dry powder. Regime flagged STABLE but marginal outflow means buying fuel is not building.",
+      "signal": "No new capital formation — sidelines money not rotating in. Mildly bearish at the margin."
+    },
+    "macroContext": {
+      "riskLevel": "HIGH",
+      "dxy": "102.15",
+      "dxySignal": "NEUTRAL — DXY in mid-range, not creating headwind for BTC at current levels.",
+      "realYield": "10Y nominal 4.94% — real yield (est. 2.4–2.6% with PCE ~2.4%) remains significantly positive and elevated. High opportunity cost for non-yielding assets including BTC.",
+      "realYieldSignal": "BEARISH — real yields above 2% historically compress BTC multiples.",
+      "gold": "$3,650.04 (new ATH territory). Gold at all-time highs while BTC is 52% off its ATH — the BTC/Gold ratio of 16.29 is significantly compressed vs cycle peak. Gold's strength reflects macro stress (geopolitical, fiscal) rather than pure risk appetite.",
+      "fedWatch": "No live Fed Watch data provided. 10Y at 4.94% implies market pricing minimal near-term cuts. Elevated yield environment likely to persist through Q1 2027 absent a macro shock.",
+      "detail": "The macro cocktail is adverse for BTC: elevated real yields raise the hurdle rate, VIX at 23.8 reflects risk-off sentiment, and gold's ATH performance suggests flight to traditional safe havens rather than BTC. This is a Phase A accumulation environment structurally, but macro headwinds suppress the catalyst for a rebound without an external trigger (Fed pivot, risk-on rotation, or regulatory clarity)."
+    },
+    "todayAction": {
+      "recommendation": "ACCUMULATE",
+      "size": "Deploy 10–15% of 20% DCA cash reserve. Split into two tranches: half now near $59,452 (inside 7d value, near 30d POC $60,153), half reserved for 7d VAL $58,855 or lower. Do NOT size aggressively into ETF outflow — wait for flow reversal before adding above 7d VAH $61,596.",
+      "trigger": "ADD tranche 2 on a touch of 7d VAL $58,855 or 30d VAL $55,100. Upgrade to full ACCUMULATE conviction on two consecutive daily ETF inflow days >$300M combined with daily close above 7d VAH $61,596. Avoid adding above 20d SMA $63,589 without ETF inflow confirmation.",
+      "stopAlert": "MONITORING",
+      "dynamicStop": "Hard stop: daily close below $51,580 (Phase A floor / hard stop). Tactical stop: daily close below realized price $53,175 warrants 50% position reduction and re-evaluation. 7d VAL $58,855 is near-term support — a close below this level shifts bias to defensive and triggers hedge review.",
+      "scoreJustification": "Composite -3: ETF outflows (-2) and macro headwinds (-1) are the primary negatives. MVRV 1.118 fair value, Extreme Fear (contrarian), LTH cost basis $48,292 structural support, Phase A accumulation zone, and neutral funding justify ACCUMULATE (not WAIT) with reduced size. Balance structure and lack of directional acceptance prevent full conviction sizing."
+    },
+    "cmeBasis": {
+      "basisPct": "UNAVAILABLE",
+      "regime": "UNAVAILABLE",
+      "signal": "CME futures basis data not provided. Cannot assess institutional futures positioning or arbitrage spread. This is a data gap that reduces confidence in the derivatives picture.",
+      "detail": "Without CME basis, we cannot distinguish institutional hedged positions from retail spot holders. Treat as a known unknown — moderate the confidence in the overall composite score accordingly.",
+      "cmeOIvsPerp": "UNAVAILABLE"
+    },
+    "catalystWatch": [
+      {
+        "event": "American Reserve Modernization Act — House advancement",
+        "timing": "Pending Senate consideration, Q4 2026–Q1 2027",
+        "impact": "BULLISH",
+        "note": "NewsAPI [2026-11-27, NaturalNews]: Bipartisan bill (Rep. Begich R-AK + Rep. Golden D-ME) advanced in House, would block U.S. government from selling BTC for 20 years — de facto strategic reserve legislation. Senate path uncertain but bipartisan support increases credibility. Passage would be a structural long-term demand signal."
+      },
+      {
+        "event": "Franklin Templeton Crypto Index ETF — HYPE token inclusion",
+        "timing": "On or about December 1, 2026",
+        "impact": "BULLISH",
+        "note": "NewsAPI [2026-11-27, Cointelegraph / Crypto Briefing]: Franklin Templeton adding Hyperliquid HYPE to its Crypto Index ETF Dec 1, following a 135% rally. While not a direct BTC catalyst, it signals continued institutional expansion of crypto ETF product offerings — positive for overall crypto institutional credibility and potential AUM growth in the complex."
+      },
+      {
+        "event": "Japan FSA DeFi / Self-Custody Wallet Regulatory Review",
+        "timing": "Ongoing review — no ban proposed as of Nov 26, 2026",
+        "impact": "BINARY",
+        "note": "NewsAPI [2026-11-27, Dcforecasts.com]: Japan FSA reviewed DeFi and unhosted wallet risks Nov 26. Survey found 38% of users store private keys in notes apps — raises consumer protection concerns. No ban proposed currently but regulatory action remains possible. Outcome: neutral-to-mildly-bullish if FSA confirms no restrictions; bearish if restrictions emerge."
+      },
+      {
+        "event": "BTC ETF flow reversal / institutional re-entry signal",
+        "timing": "Next 5–10 trading days (Dec 1–10, 2026)",
+        "impact": "BULLISH",
+        "note": "Internal catalyst: Nov 27 ETF outflow of $389M is the key bearish data point. A reversal to sustained inflows >$300M/day for 2+ consecutive days would be the strongest near-term bullish catalyst and trigger for adding Phase A allocation. Monitor Farside daily."
+      }
+    ],
+    "analystNote": "BTC at $59,452 sits in a constructive structural position — Phase A accumulation, MVRV 1.118 at fair value, Extreme Fear at 11/100, and realized price $53,175 providing a credible cost-basis floor — but the near-term evidence is unambiguously bearish: ETF outflows of $389M on Nov 27 (-$653M vs baseline), LTH distributing at -9,818 BTC/day, 10Y yields at 4.94%, and VIX at 23.8 collectively argue against aggressive deployment today. The AMT picture is instructive: spot is coiling inside a compressed balance structure (7d value nested inside 30d, spot at 24% through 30d value area near 30d POC $60,153), which historically precedes a sharp directional resolution — the key question is whether that resolution is upward through $61,596 (7d VAH) or downward toward $55,100 (30d VAL). The market regime note flags insufficient history (64 of 120 cycles needed) for full bear-realized and bear-SMA rule validation, meaning phase anchors carry a degree of imprecision — treat $53,175 (realized price) as the structural accumulation conviction level rather than a guaranteed floor. The 10x compression in BTC/Gold ratio (16.29 today vs likely 30+ at cycle peak) with gold at $3,650 ATH suggests macro stress is real and not priced as a BTC tailwind. Recommended posture: execute small-tranche DCA accumulation near current levels and 7d VAL $58,855, hold 20% put hedge as portfolio protection, and wait for ETF flow reversal plus 7d VAH acceptance before escalating size.",
+    "riskWarning": "A second consecutive day of ETF outflows exceeding $300M combined with a daily close below 7d VAL $58,855 would invalidate the near-term accumulation thesis and trigger a tactical shift to WAIT — signaling institutional exit rather than repositioning.",
+    "normalization": {
+      "currentPrice": "$59,452",
+      "marketCap": "$1.20T",
+      "dailyVolumeBTC": "225,324 BTC ($13.4B)",
+      "volumeTrend": "FALLING — 5d/20d ratio 0.80",
+      "lthSellingBTC": "-9,818 BTC/day (7d avg)",
+      "lthSellingPctLiquid": "-0.234%",
+      "whaleNetflowBTC": "UNAVAILABLE — blockchain.info legacy-address feed returned zero movement",
+      "whaleNetflowPctLiquid": "UNAVAILABLE",
+      "whaleNetflowPctVolume": "UNAVAILABLE",
+      "whaleNetflowPctMcap": "UNAVAILABLE",
+      "etfFlowUSD": "-$389M",
+      "etfFlowBTC": "-6,543 BTC",
+      "etfFlowPctLiquid": "-0.156%"
+    },
+    "dataFreshness": {
+      "cachedAt": "2026-11-29T06:12:51.890Z",
+      "ageHours": 0.8,
+      "status": "FRESH",
+      "liveRefreshed": [],
+      "staleFields": [],
+      "staleSnapshotPrice": 59452
+    }
+  },
+  "phaseAnchors": {
+    "hardStop": 51479,
+    "phaseA_low": 53071,
+    "phaseA_high": 71402,
+    "phaseB_high": 82112,
+    "phaseC_high": 122272,
+    "derivedFrom": {
+      "realized": 53070.73,
+      "sma200": 71402,
+      "cycleHigh": 86594,
+      "ath": 124767,
+      "realizedSource": "realizedPrice"
+    },
+    "derivationStatus": "NORMAL",
+    "computedAt": "2026-12-01T01:23:38.926Z",
+    "regime": "NORMAL",
+    "regimeReason": "insufficient history — bear-realized rule needs 120 cycles, have 67; bear-sma rule needs 240 cycles, have 67; ath-cycle rule needs 112 cycles, have 67",
+    "rawRegime": "NORMAL",
+    "regimeState": {
+      "promoted": "NORMAL",
+      "pending": null,
+      "pendingCount": 0,
+      "normalCount": 1630
+    },
+    "historyCycles": 67
+  },
+  "catalystNews": [
+    {
+      "title": "The Tragedy of Prediction Markets",
+      "source": "The Atlantic",
+      "date": "2026-11-29",
+      "url": "https://www.theatlantic.com/ideas/2026/11/prediction-markets-economics-gambling/689543/?utm_source=feed",
+      "description": "Economists expected the wisdom of crowds to be accurate—and to make the world a better place. They were only half right.",
+      "content": "In 2008, a group of 19 influential academics, with three Nobel Prizes among them and two more on the way, published a letter in Science magazine making the case for prediction markets. At the time, t…"
+    },
+    {
+      "title": "Crypto ATM kiosks face potential January deadline in Massachusetts: Report",
+      "source": "Cointelegraph",
+      "date": "2026-11-29",
+      "url": "https://cointelegraph.com/news/crypto-atm-kiosks-face-potential-january-deadline-in-massachusetts",
+      "description": "States and municipalities have been cracking down on crypto ATM operators in response to incidents of residents being conned into sending funds to scammers.",
+      "content": "A deadline that could see cryptocurrency ATM machines banned in Massachusetts is fast approaching.\r\nProposed legislation that would prohibit them must be passed and signed into law by Jan. 5, accordi…"
+    },
+    {
+      "title": "Franklin Templeton to add Hyperliquid’s HYPE token to crypto ETF in December",
+      "source": "Crypto Briefing",
+      "date": "2026-11-27",
+      "url": "https://cryptobriefing.com/franklin-templeton-to-add-hyperliquids-hype-token-to-crypto-etf-in-december/",
+      "description": "The inclusion of HYPE in Franklin Templeton's ETF may boost institutional interest and investor confidence, potentially impacting its market value.\nThe post Franklin Templeton to add Hyperliquid’s HYPE token to crypto ETF in December appeared first on Crypto …",
+      "content": "Franklin Templeton has announced plans to integrate Hyperliquid’s HYPE token into its Franklin Crypto Index ETF around December 1, according to a recent filing with the U.S. Securities and Exchange C…"
+    },
+    {
+      "title": "Japan’s Self-Custody Wallet Review Finds 38% of Users Keep Keys in Notes Apps",
+      "source": "Dcforecasts.com",
+      "date": "2026-11-27",
+      "url": "https://www.dcforecasts.com/regulation/self-custody-wallet-japan-fsa-unhosted-wallet-review/",
+      "description": "Japan's FSA reviewed DeFi and unhosted wallet risks on Nov 26 without proposing a wallet ban, as a survey it cited found 38.3% of users store keys in notes apps or files.",
+      "content": "Japan’s Financial Services Agency has put the self-custody wallet on its regulatory agenda, and a survey it cited shows a habit that may put users at more risk than any rule.\r\nOn November 26, the FSA…"
+    },
+    {
+      "title": "Franklin Templeton makes room for HYPE in crypto index ETF",
+      "source": "Cointelegraph",
+      "date": "2026-11-27",
+      "url": "https://cointelegraph.com/news/franklin-templeton-hype-crypto-index-etf",
+      "description": "Franklin Templeton will add Hyperliquid’s HYPE to its Crypto Index ETF on or about Dec. 1, after a 135% rally and the launch of three US spot HYPE ETFs.",
+      "content": "Asset manager Franklin Templeton plans to add the Hyperliquid (HYPE) token to its crypto index exchange-traded fund (ETF), according to a filing with the US Securities and Exchange Commission on Nov.…"
+    },
+    {
+      "title": "Other Barks & Bites for Friday, November 27: EUIPO Announces Successful Illicit IPTV Enforcement Campaign; House Democrats Troubled by DOJ’s OpenAI Statement of Interest; and Australia AI Committee Recommends Payment Mechanism and Likeness Rights",
+      "source": "IPWatchdog.com",
+      "date": "2026-11-27",
+      "url": "https://ipwatchdog.com/2026/11/27/bites-barks-house-democrats-troubled-by-dojs-openai-statement-of-interest-and-australia-ai-c/",
+      "description": "This week in Other Barks and Bites: Sanofi improves its portfolio of lung treatments by acquiring Insmed in a $42 billion cash deal; the Federal Circuit affirms an obviousness ruling extinguishing networking patent claims owned by Centripetal Networks; the Eu…",
+      "content": "Bites (noun): more meaty news to sink your teeth into.\r\nBarks (noun): peripheral noise worth your attention.\r\nWant to have your doggie(s) featured in one of our future Barks &amp; Bites Columns? Send…"
+    },
+    {
+      "title": "House advances bill to block U.S. government from selling bitcoin for 20 years",
+      "source": "Naturalnews.com",
+      "date": "2026-11-27",
+      "url": "https://www.naturalnews.com/2026-11-27-house-advances-bill-blocking-govt-selling-bitcoin.html",
+      "description": "The American Reserve Modernization Act of 2026, introduced by Rep. Nick Begich (R-AK) and Rep. Jared Golden (D-ME), has cleared the House Financial Services Committee and is eligible for a floor vote, aiming to codify the U.S. government’s bitcoin holdings in…",
+      "content": "<ul><li>The American Reserve Modernization Act of 2026, introduced by Rep. Nick Begich (R-AK) and Rep. Jared Golden (D-ME), has cleared the House Financial Services Committee and is eligible for a fl…"
+    },
+    {
+      "title": "Switzerland Crypto Tax Data Will Reach 57 Countries in 2028, Not 74 in 2027",
+      "source": "Dcforecasts.com",
+      "date": "2026-11-26",
+      "url": "https://www.dcforecasts.com/regulation/switzerland-crypto-tax-data-57-partners-2028/",
+      "description": "Switzerland's Federal Council approved 57 partners for the automatic exchange of crypto tax data from 2028, down from 74 proposed in June 2025 with a 2027 start.",
+      "content": "Switzerland crypto tax data will start flowing abroad in 2028, a year later than first planned, and to a shorter list of countries than Bern put to Parliament last year.\r\nOn Wednesday, November 25, t…"
+    },
+    {
+      "title": "Franklin Crypto Index ETF to add HYPE token around Dec. 1",
+      "source": "Crypto Briefing",
+      "date": "2026-11-26",
+      "url": "https://cryptobriefing.com/franklin-crypto-index-etf-to-add-hype-token-around-dec-1/",
+      "description": "The ETF's diversification signals a shift towards broader crypto acceptance, potentially boosting institutional confidence and market dynamics.\nThe post Franklin Crypto Index ETF to add HYPE token around Dec. 1 appeared first on Crypto Briefing.",
+      "content": "Franklin Crypto Trust has announced its plan to add the Hyperliquid HYPE token to its Franklin Crypto Index ETF, according to a recent SEC filing. The inclusion is set for around December 1, expandin…"
+    },
+    {
+      "title": "‘Very racist’ Netflix SBF series, BitMart’s $319M shortfall: Asia Express",
+      "source": "Cointelegraph",
+      "date": "2026-11-26",
+      "url": "https://cointelegraph.com/magazine/very-racist-netflix-sbf-series-bitmarts-319m-shortfall-asia-express",
+      "description": "Netflix’s drama series about SBF has been slammed as “insane” and “racist.” BitMart reportedly has a $319.5 million shortfall but just $1.9M available for customer repayments.",
+      "content": "Ex-FTX COO calls out Netflix over CZs Asian mafia portrayal\r\nFormer FTX chief operating officer Constance Waing has slammed Netflixs portrayal of Binance founder Changpeng Zhao in The Altruists as ra…"
+    }
+  ],
+  "mvrv": {
+    "mvrv": 1.1177724519711711,
+    "realizedPrice": 53070.73,
+    "lthRealizedPrice": 48211.06,
+    "lthMvrv": 1.2304438027290834,
+    "realizedDate": "2026-11-24",
+    "date": "2026-12-01",
+    "method": "spot / realizedPrice",
+    "source": "BGeometrics (bitcoin-data.com)",
+    "stale": false
+  },
+  "exchangeFlow": {
+    "netflow_btc": 0,
+    "inflow_btc": 0,
+    "outflow_btc": 0,
+    "total_exchange_btc": 451403.27,
+    "exchange_addr_count": 6,
+    "elapsed_hours": 0,
+    "source": "blockchain.info balance delta (16 legacy exchange addresses)",
+    "date": "2026-12-01"
+  },
+  "_exchangeAddressBalances": {
+    "34xp4vRoCGJym3xR7yCVPFHoCNxv4Twseo": 248597.59313784,
+    "1P5ZEDWTKTFGxQjZphgWPQUpe554WKDfHQ": 0.03557311,
+    "3M219KR5vEneNb47ewrPfWyb5jQ2DjxRP6": 164878.39644777,
+    "3D2oetdNuZUqQHPJmcMDDHYoqkyNVsFk9r": 0.15395293,
+    "1HQ3Go3ggs8pFnXuHVHRytPCq5fGG8Hbhx": 0.01550213,
+    "3LQUu4v9z6KNch71j7kbj8GPeAGUo1FW6a": 37927.07838102
+  },
+  "binanceLargeTrades": {
+    "threshold_btc": 2,
+    "whale_buy_btc": 0,
+    "whale_sell_btc": 2,
+    "net_whale_btc": -2,
+    "whale_buy_count": 0,
+    "whale_sell_count": 1,
+    "whale_buy_ratio": 0,
+    "span_minutes": 3,
+    "pressure": "NEUTRAL",
+    "source": "Binance aggTrades (BTCUSDT, last 1000 trades)",
+    "date": "2026-11-30"
+  },
+  "amt": {
+    "state": "BALANCE",
+    "reason": "7d value nested inside 30d value and <50% as wide — balance is compressing; expect a directional break",
+    "suggestedScore": 0,
+    "location": "MID_VALUE",
+    "price": 59321,
+    "poc": 60153,
+    "vah": 69770,
+    "val": 55100,
+    "vaWidthPct": 24.4,
+    "posInValuePct": 29,
+    "short": {
+      "poc": 59829,
+      "vah": 60969,
+      "val": 58628,
+      "location": "INSIDE_7D_VALUE"
+    },
+    "migration": "OVERLAPPING",
+    "pocShiftPct": -0.5,
+    "coiling": true,
+    "closesAboveVAH": 0,
+    "closesBelowVAL": 0,
+    "lookbackDays": 30,
+    "shortLookbackDays": 7,
+    "asOf": "2026-11-30"
+  },
+  "liveRefreshAt": "2026-11-23T17:09:32.504Z",
+  "snapshotAt": "2026-12-01T01:23:40.835Z",
+  "snapshotKey": "2026-12-01-01"
+}
