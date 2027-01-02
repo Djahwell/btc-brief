@@ -429,6 +429,13 @@
    "events": [],
    "recordedAt": "2027-01-01T06:36:18.807Z",
    "sourcesOk": true
+  },
+  {
+   "date": "2027-01-02",
+   "within48h": false,
+   "events": [],
+   "recordedAt": "2027-01-02T05:53:56.771Z",
+   "sourcesOk": true
   }
  ]
 }
